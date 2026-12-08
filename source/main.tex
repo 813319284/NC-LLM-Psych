@@ -166,9 +166,8 @@ test \citep{aoki2025testing}, which is the account our manipulation of the model
 to. We factorially cross the two private readings while specifying conditional independence given the
 world state, so that the weight on the model's own evidence
 becomes a measurable quantity, and we manipulate the corresponding direction in the residual stream
-\citep{turner2023activation,zou2023representation}; the finding that the model's own belief is
-linearly present in the state used to answer about another agent connects to work on what models
-can report about their own states \citep{kadavath2022language,binder2024looking} and to evidence
+\citep{turner2023activation,zou2023representation}; the finding that a self-evidence contrast is linearly present in the state used to answer about another
+agent connects to work on what models can report about their own states \citep{kadavath2022language,binder2024looking} and to evidence
 that stated reasoning need not reflect the underlying computation \citep{turpin2023language}.
 
 Our primary design is normative. A ball is placed in one of two boxes with equal probability; the
@@ -203,9 +202,9 @@ the two sources reduces the leak by a factor of \num{1.6} to \num{7.0} and raise
 \num{23} points, whereas instructing the model to consider the agent's perspective does not help,
 and the model's integration is order-dependent in a way that optimal integration forbids. A
 residual leak survives explicit attribution, so a label is not the whole of the repair.
-In activation space the model's own belief is linearly present in the representation from which
-it answers about Ana, and injecting that direction moves the answer towards the model's own
-evidence while matched directions do not. What can be localised is what training does to the transfer. Items whose
+In activation space a contrast built from the model's own evidence is linearly present in the state
+that answers about Ana, and injecting that direction moves the answer towards the model's own evidence
+while matched directions do not. What can be localised is what training does to the transfer. Items whose
 ownership must be inferred teach a boundary that crosses phrasings, including phrasings the model
 never saw; items that carry the labels transfer less far.
 
@@ -385,9 +384,9 @@ slightly from the one in Table~\ref{tab:labels}. The correct answer is always no
 only her own source. Five of the six models answer no on \num{0.61} to
 \num{0.96} of items, while the attribution of Ana's belief on those same items is displaced by that
 source by \num{0.32} to \num{0.99} of the effect of Ana's own evidence (\cref{tab:aware}). The
-ownership information is available under this question and the attribution still moves with the
-model's own source; the probe is a behavioural comparison across question forms rather than an
-independent measurement of internal access. Phi-3.5-mini is the exception:
+the answer to that question and the attribution behave differently on the same items; the probe is a
+behavioural comparison across question forms rather than a measurement of internal access, since a
+blanket tendency to answer no would give the same no-rate. Phi-3.5-mini is the exception:
 it answers at chance (\num{0.48}) and leaks \num{0.42}.
 
 A second probe addresses the reading that the models pool the two reports because they take them to
@@ -700,8 +699,8 @@ report, the question put as what she believes---leaves the lure rate on the batt
 at both seeds against \num{0.208} before training, and it leaves the plain phrasing from which the
 transfer in the previous section was measured at \num{0.33} and \num{0.51}, where the arm trained on
 that phrasing reaches \num{-0.01}. Transfer therefore follows the crossed-evidence task family, across domains,
-formats and evidence orders. A few hundred examples therefore establish a family-specific source-separation skill that stops at
-the two external tasks.
+formats and evidence orders. The adapters that received the two external evaluations therefore carry a family-specific
+source-separation skill, and nothing here shows it reaching the two external tasks.
 
 That pattern has a name in psychology: a rule carries over to anything it covers, whereas a response
 learned from exemplars carries over to what resembles the training items \citep{nosofsky1986attention,rouder2006comparing}. Two independent failures to
@@ -734,20 +733,16 @@ unavailable to that agent, so crossed-evidence tasks should report the leak alon
 and sign-off as well as explanation and collaborative writing---are exposed to the same bias, and
 capability does not remove it: naturalistic leakage is \num{0.90} at 32B, \num{0.87} at 7B and
 \num{0.50} at 14B. Third, the bias is not a strategy that instruction switches off: the five
-conditions we tested leave it in place, and the one that asks for her perspective raises it. It is
-visible and manipulable in the network, which makes it a target for intervention rather than
-prompting. A few hundred crossed-evidence examples from
-domains absent at test time cut the leak across the nine phrasings that state ownership truthfully, provided the items
-leave ownership to be inferred, and leave the unlabelled phrasing at a third of the baseline leak
+conditions we tested leave it in place, and the one that asks for her perspective raises it. It is visible and manipulable in the network: a target for intervention, not only for prompting. A few hundred crossed-evidence examples from domains absent at test time cut the leak across the nine
+formats that keep the two sources correctly attributed---plain format and neutral header among
+them---provided the items leave ownership to be inferred, and leave the unlabelled phrasing at a third of the baseline leak
 (\num{0.29} against \num{0.90}) when the items carry the labels instead, or at \num{0.20}--\num{0.22}
-in the arms that cross the two evidence orders (\cref{fig:transfer}). What does not come with scale is the inference itself: within the crossed-evidence items tested here
-it can be taught, and it is taught by withholding the labels.
+in the arms that cross the two evidence orders (\cref{fig:transfer}). The inference itself does not come with scale: here it is taught by withholding the labels.
 
 For practice the marking is cheap and, in the format we tested, effective: one line naming the two
 owners reduces the leak up to \num{7.0}-fold and raises accuracy up to \num{23} points, without
-training or changing the model. Applying the same marking to the normative task reduces the leak in two of three
-models tested; the corresponding reductions were \num{0.22}, \num{0.17} and \num{0.03} in
-Qwen2.5-14B, Phi-3.5-mini and Qwen2.5-7B, respectively. Applying it to the pedagogical items makes the
+training or changing the model. Applying the same marking to the normative task reduces the leak by \num{0.22}, \num{0.17} and
+\num{0.03} in Qwen2.5-14B, Phi-3.5-mini and Qwen2.5-7B, respectively. Applying it to the pedagogical items makes the
 private-evidence ratio worse rather than better (\num{0.71} to \num{0.85} in 7B, \num{0.27} to
 \num{0.74} in 14B, \num{0.85} to \num{1.02} in Phi-3.5-mini), with accuracy falling in all three.
 The training route
