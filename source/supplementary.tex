@@ -68,7 +68,7 @@ never pooled with the $r=0.8$ block.
 All sixteen domains are listed in Supplementary Table~S8. Each domain contributes the
 four crossed cells and eight repetitions, giving \num{512} records per model
 (sixteen domains $\times$ four cells $\times$ eight repetitions). In the sports domain both
-sentences are about the same proposition---the home side's result---so the four cells cross one
+sentences are about the same proposition, the home side's result, so the four cells cross one
 outcome rather than two different propositions. Sources
 were chosen so that neither source is strictly more reliable than the other by
 construction; where a domain names a source type (a tracking page, a neighbour), no
@@ -246,8 +246,8 @@ on the four-phrasing set at identical exposure.
 \caption{Leak $k_{\mathrm{self}}/k_{\mathrm{Ana}}$ in ten phrasings of the held-out items,
 Qwen2.5-7B, means over seeds. \emph{A} states no ownership; \emph{Brev} and \emph{Grev} state it
 correctly with the agent's evidence first; \emph{F} exchanges the two labels. The evaluation design is
-orthogonal---256 records per phrasing, with both statement orders rendered wherever the phrasing leaves
-the order free and the same text rendered twice where it does not---so each column is a regression
+orthogonal (256 records per phrasing, with both statement orders rendered wherever the phrasing leaves
+the order free and the same text rendered twice where it does not), so each column is a regression
 coefficient with domain intercepts. The random
 answer-label control has a competence coefficient at the noise floor, so its ratios are not reported;
 its accuracy is \num{0.50} in every phrasing. The block below the second rule is a separate order
@@ -275,7 +275,7 @@ phrasing & before & train \emph{A} & train \emph{B} & train \emph{BGHK} & random
 \emph{Afwd} plain, model's evidence first & $+0.764$ & $+0.075$ & $+0.180$ & $+0.146$ & --- \\
 \emph{Arev} plain, agent's evidence first & $+1.057$ & $+0.032$ & $+0.429$ & $+1.337$ & --- \\
 \midrule
-\multicolumn{6}{@{}l}{\emph{Order control --- each row is one arm, its two numeric columns are}} \\
+\multicolumn{6}{@{}l}{\emph{Order control: each row is one arm, its two numeric columns are}} \\
 \multicolumn{6}{@{}l}{\emph{that arm evaluated on \emph{Afwd} and on \emph{Arev}, not two arms}} \\
 \emph{Afixed}, no labels, one training order & --- & $+0.012$ & $+0.130$ & --- & --- \\
 \quad accuracy of \emph{Afixed} & --- & $1.000$ & $0.969$ & --- & --- \\
@@ -327,7 +327,7 @@ the comparison is dominated by the adapter's cost to the model rather than by tr
 read it as evidence either way.
 
 \paragraph{The unit is the item family, not the task and not the surface.} Two readings survive the
-two failures above: the rule is bound to the task, or it is bound to the surface---the question form,
+two failures above: the rule is bound to the task, or it is bound to the surface: the question form,
 the shape of the options, the narrative frame. The second is testable with the same content. We wrote
 the sixteen naturalistic domains in the false-belief frame: an object whose location is fixed by the
 evidence, an agent who holds only her own report and cannot check it, and the question put as what she
@@ -496,8 +496,8 @@ The main text reports that the labels lower the late-layer self-anchor $\lambda$
 self-component is normally suppressed. A natural reading is that the labels repair the behaviour by
 removing that component. The intervention below removes one measured component from the labelled state
 and reports what the leak does; a mediation test would instead restore that component inside the
-labelled state, which is not run here, so the numbers are reported as what they are---an intervention
-on one component---and not as a test of mediation.
+labelled state, which is not run here, so the numbers are reported as what they are (an intervention
+on one component) and not as a test of mediation.
 
 We estimate the self-contrast direction $u$ at layer 19 of Qwen2.5-7B on one half of the unlabelled
 items, then project $u$ out of the answer position at that layer in the labelled run, and report what
@@ -540,8 +540,8 @@ is run here. Keep the question and the items fixed and vary only their superfici
 training items (same content, new vocabulary); if transfer tracks resemblance rather than coverage,
 the exemplar account wins. Keep the items fixed and vary only the question form, with the training set
 covering every form; if transfer still fails, the gate is on the item family rather than on the
-question. And fit both models to the same item-level data---an exemplar model with a similarity kernel
-over the sixteen domains, and a rule model with a per-family gate---and compare held-out likelihood.
+question. And fit both models to the same item-level data (an exemplar model with a similarity kernel
+over the sixteen domains, and a rule model with a per-family gate) and compare held-out likelihood.
 The second and third are the ones that would make the claim in the main text quantitative rather than
 characterising.
 
@@ -789,7 +789,7 @@ Phi-3.5-mini & \num{+23.5} [+7.1, +39.2] & \num{+15.6} [+10.1, +21.2] & \num{0.6
 The private coefficient is the primary evidence and is positive with an interval away from zero in
 every checkpoint, so a statistic the rule explicitly excludes still moves the decision; for Qwen2.5-7B
 it is \num{9.0} logits with a 95\% interval of [\num{6.7}, \num{11.3}]. The record coefficient is
-estimated less tightly---in Qwen2.5-7B its interval spans zero---so the ratio to it is reported as a
+estimated less tightly (in Qwen2.5-7B its interval spans zero), so the ratio to it is reported as a
 descriptive quantity, from \num{0.33} in Qwen2.5-14B to \num{0.87} in Qwen2.5-7B, and the private
 coefficient is what the claim rests on.
 
