@@ -1,13 +1,17 @@
 # 投稿前清单（PI 用，按顺序做，30 分钟内可完成）
 
-## 0. 还需要 PI 亲自决定的事项
+## 0. PI 已拍板（2026-12-08，全部落实）
 
 - [x] 作者与单位：`Chen Yang` / `Chunyi Chen`（CUST），已写入 `source/main.tex`
-- [x] Author contributions / Competing interests / Funding：正文末四节已写实
-- [ ] 仓库 DOI：正文 Data/Code availability 两处现为 GitHub URL；换 Zenodo 就两处一起换
-- [ ] **公开仓库可访问性**：`https://github.com/813319284/NC-LLM-Psych` 从外部匿名访问返回 404
-      （2026-12-08 核对），投稿前必须设为公开，否则 availability 声明不成立
-- [ ] **AI 使用披露**：按 NC 编辑政策确认"仅用于语言润色"的表述与事实一致（数字门禁覆盖不到）
+- [x] Author contributions / Competing interests / Funding：正文末四节已写实，PI 确认照发
+- [x] **署名方式：公开署名**（不走双匿名）
+- [x] **投稿日期：2026-12-15 之前**
+- [x] **不做 Zenodo DOI**：availability 用仓库 + `tag v1.0`
+- [x] **许可证：代码 MIT（`LICENSE`）+ 数据与产物 CC BY 4.0（`LICENSE-DATA`）**
+- [x] **公开仓库已就绪**：`https://github.com/813319284/NC-LLM-Psych`（`main` = 本包，`tag v1.0`），
+      匿名校验 608/608 文件一致、`manuscript.pdf` 的 sha256 相同
+- [x] **AI 使用披露**："仅用于语言润色"PI 确认与事实一致
+- [x] **相关在审/已发表工作**：PI 确认无同类在投件，重复度一项可按"无"填写
 
 ## 0.5 上传三步（GPT 054 给的顺序，按系统实际字段顺序可微调）
 

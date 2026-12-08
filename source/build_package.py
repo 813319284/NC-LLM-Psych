@@ -102,6 +102,10 @@ def main():
     for dest in (dst, rep):
         shutil.copy2(os.path.join(ROOT, "requirements.txt"),
                      os.path.join(dest, "requirements.txt"))
+    # the licences ship at the package root: the repository and the deposit must state the same terms
+    for f in ("LICENSE", "LICENSE-DATA"):
+        if os.path.exists(os.path.join(ROOT, f)):
+            shutil.copy2(os.path.join(ROOT, f), os.path.join(dst, f))
     pdir = os.path.join(rep, "paper")
     os.makedirs(os.path.join(pdir, "figures"))
     for f in TEX + DOCS:
