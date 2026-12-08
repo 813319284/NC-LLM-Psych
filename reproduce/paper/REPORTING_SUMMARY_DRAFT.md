@@ -74,11 +74,11 @@
 - 作者贡献：正文 "Author contributions" 已写实（C.Y. 设计/实现/撰写；C.C. 指导/修订；两人讨论并批准）
 - 利益冲突：正文已声明 "The authors declare no competing interests."
 - 资助：正文 "Funding" 已写实（吉林省科技发展计划，Grant No. 20260203045SF）
-- 数据可用性：需 PI 确认仓库公开可访问或换成 Zenodo DOI
+- 数据可用性：`https://github.com/813319284/NC-LLM-Psych`，随稿版本为 `tag v1.0`；仓库已公开，匿名可读（见下节）
 - 预注册：本研究**未预注册**（探索性计算研究）；若表单要求说明，用这句
 - 报告规范：无适用的 EQUATOR 规范（非临床、非流行病学）；统计报告遵循 Methods "Statistics" 段
 - 材料转让协议：无
-- AI 使用：正文 "Use of AI-assisted tools" 声明仅用于语言润色，生成数据、分析与科学内容均无 AI 参与（PI 需确认与事实一致）
+- AI 使用：正文 "Use of AI-assisted tools" 声明仅用于语言润色，生成数据、分析与科学内容均无 AI 参与；PI 已于 2026-12-08 确认与事实一致
 
 ## PI 已确认（2026-12-08，无需再问）
 
