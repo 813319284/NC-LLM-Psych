@@ -1,0 +1,21 @@
+# Reproduction requirements.
+#
+# Tier 1 -- the ten gates and the audit (every number, every table cell, every figure-to-table
+#   comparison, the splits, the stimulus manifest, the sentence-level bindings):
+#
+#       numpy only.  Nothing below this line is needed.
+#
+# Tier 2 -- `check_release.py`, which additionally rebuilds the nine figures and both PDFs:
+#   the plotting stack plus a LaTeX toolchain (pdflatex, bibtex, pdfinfo, pdftotext).
+#   These are the versions the shipped package was verified with; a different font stack
+#   regenerates the figures with an identical text layer but a different byte stream, and the
+#   check reports which of the two comparisons held.
+numpy==2.2.6
+matplotlib==3.11.2
+Pillow==13.0.0
+scipy==1.17.1
+
+# Tier 3 -- re-running the model experiments or the training arms (optional, needs a GPU):
+# torch==2.8.0+cu128
+# transformers==4.57.6
+# peft==0.22.0
