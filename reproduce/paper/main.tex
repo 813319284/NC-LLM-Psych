@@ -384,7 +384,7 @@ slightly from the one in Table~\ref{tab:labels}. The correct answer is always no
 only her own source. Five of the six models answer no on \num{0.61} to
 \num{0.96} of items, while the attribution of Ana's belief on those same items is displaced by that
 source by \num{0.32} to \num{0.99} of the effect of Ana's own evidence (\cref{tab:aware}). The
-the answer to that question and the attribution behave differently on the same items; the probe is a
+answer to that question and the attribution behave differently on the same items; the probe is a
 behavioural comparison across question forms rather than a measurement of internal access, since a
 blanket tendency to answer no would give the same no-rate. Phi-3.5-mini is the exception:
 it answers at chance (\num{0.48}) and leaks \num{0.42}.
@@ -626,7 +626,7 @@ items. Bars are means over the training-data replicates of each arm; dots are th
 \end{figure}
 
 Training on the plain juxtaposition, which states no ownership and leaves the reader to infer it,
-produced a boundary that transfers to every phrasing that states the ownership truthfully: the leak
+produced a boundary that transfers to every phrasing that keeps the two sources correctly attributed: the leak
 on the plain format falls from \num{0.90} to \num{0.05}, and over the nine of them the mean absolute
 leak is \num{0.058} (\num{0.059} across the twenty-seven arm-seed values, largest \num{0.14}). The two phrasings that put the agent's evidence first, with the labels correct, are repaired as
 completely as the rest (\num{0.03} and \num{0.03}). The coefficient on the model's own evidence falls from \num{7.77} to \num{0.74} logits
@@ -663,7 +663,7 @@ that position, which is what a cue does.
 
 The unlabelled arm reproduces in a second family. In Mistral-7B-Instruct-v0.3 its plain-format leak
 falls from \num{1.23} to \num{-0.01} and \num{0.02} over two replicates, and the nine phrasings that
-state ownership truthfully stay between \num{-0.02} and \num{0.03} (Supplementary Section~8).
+keep the two sources correctly attributed stay between \num{-0.02} and \num{0.03} (Supplementary Section~8).
 
 At inference a label supplies the separation the answer
 otherwise lacks; in training it supplies it too, and what transfers afterwards is strongest for the phrasing the
