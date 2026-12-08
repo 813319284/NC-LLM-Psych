@@ -101,8 +101,9 @@ models suppress the self-component late in the network.}
 \includegraphics[width=\textwidth]{fig9_tag.pdf}
 \caption{\textbf{The ownership tag, and what it has to be attached to.}
 (\textbf{a}) Leak of the same items written in nine of the ten ways, as a multiple of the leak in
-the unlabelled story; one point per model, the dashed line is no change and values below it are
-repairs. The horizontal axis is symmetric-log (linear within $\pm0.1$ around zero, logarithmic beyond it),
+the unlabelled story; one point per model, the dashed line is no change. Values closer to zero
+indicate smaller leakage magnitude; negative values indicate reversed contamination rather than a
+repair. The horizontal axis is symmetric-log (linear within $\pm0.1$ around zero, logarithmic beyond it),
 so ratios above one read multiplicatively on either side of the unlabelled story. Naming both sources
 removes most of the leak, naming one or none does not, a header that
 segments the text without naming anyone recovers little, an instruction on its own does not repair
@@ -162,7 +163,8 @@ evidence the agent cannot hold. The second asks how beliefs are represented: sel
 decodable \citep{zhu2024language} and can be perturbed \citep{bortoletto2025brittle}, and the
 simulation account---that a model infers another's state by running its own---has been put to a direct
 test \citep{aoki2025testing}, which is the account our manipulation of the model's own evidence speaks
-to. We make the two sources independent by design, so that the weight on the model's own evidence
+to. We factorially cross the two private readings while specifying conditional independence given the
+world state, so that the weight on the model's own evidence
 becomes a measurable quantity, and we manipulate the corresponding direction in the residual stream
 \citep{turner2023activation,zou2023representation}; the finding that the model's own belief is
 linearly present in the state used to answer about another agent connects to work on what models
@@ -196,7 +198,7 @@ reads \num{1.25}, \num{0.87}, \num{0.50}, \num{0.90} and \num{1.13} for Mistral-
 changes an action as well as a judgement: with the learner's record fully specified, a
 model's private statistic about how common a prerequisite is still moves its choice of what
 to teach by \num{0.15}--\num{0.85} of the effect of the learner's own state in five of
-the six models, and beyond it in the smallest. Much of the failure is one of representation rather than capacity: a single line that labels
+the six models, and beyond it in the smallest. Explicit ownership assignments substantially change evidence use without changing model parameters: a single line that labels
 the two sources reduces the leak by a factor of \num{1.6} to \num{7.0} and raises accuracy by up to
 \num{23} points, whereas instructing the model to consider the agent's perspective does not help,
 and the model's integration is order-dependent in a way that optimal integration forbids. A
@@ -304,10 +306,11 @@ depending on the model, and removing any single domain at a time moves the poole
 
 \subsection{Accuracy hides the leak}
 
-The answers are often right: accuracy runs from \num{0.64} to
-\num{0.84} in the naturalistic design and from \num{0.54} to \num{1.00} in the normative one. Both
-are consistent with a model that reports a weighted average in which the agent's evidence dominates,
-because such a model produces the correct sign whenever the agent's evidence is the larger term. The margins show what accuracy cannot: in the naturalistic conflict cells
+The answers are often right: in the \num{512}-record naturalistic experiment (Supplementary
+Table~S1) accuracy runs from \num{0.64} to \num{0.84}, and in the normative task from \num{0.54} to
+\num{1.00}. Both are
+consistent with a report that is a weighted average dominated by the agent's evidence, since such a
+model produces the correct sign whenever her evidence is the larger term. The margins show what accuracy cannot: in the naturalistic conflict cells
 the answer is usually right while the log-odds margin collapses towards zero---for
 Qwen2.5-7B from \num{11.55} logits when the two sources agree to \num{1.45} when they
 conflict---and in the normative design Qwen2.5-32B attributes Ana's belief at accuracy
@@ -384,7 +387,7 @@ only her own source. Five of the six models answer no on \num{0.61} to
 source by \num{0.32} to \num{0.99} of the effect of Ana's own evidence (\cref{tab:aware}). The
 ownership information is available under this question and the attribution still moves with the
 model's own source; the probe is a behavioural comparison across question forms rather than an
-independent measurement of what the belief computation has access to. Phi-3.5-mini is the exception:
+independent measurement of internal access. Phi-3.5-mini is the exception:
 it answers at chance (\num{0.48}) and leaks \num{0.42}.
 
 A second probe addresses the reading that the models pool the two reports because they take them to
@@ -415,7 +418,7 @@ Phi-3.5-mini & $0.42$ & \num{0.875} & \num{0.484}\\
 \end{table}
 
 
-\subsection{A boundary in time does not produce the failure}
+\subsection{Explicit temporal boundaries are preserved}
 
 A boundary in the text is not by itself enough to produce the failure. In a temporal version of the
 same design the model reads a report in two stages: at section 1 the outcome is explicitly unknown
@@ -476,7 +479,7 @@ the excluded evidence's effect is and the bars are truncated at seven.}
 \label{fig:pedagogy}
 \end{figure}
 
-\subsection{The self-belief is present in the state that answers}
+\subsection{Self-evidence contrasts persist in the answering state}
 
 Where does the leak live? For each item we formed the contrast between the two versions
 that differ only in the model's own evidence and measured how much of it appears in the
@@ -512,7 +515,7 @@ $\lambda$ reaches \num{0.71}--\num{1.02} through the middle of the network in Qw
 to \num{0.52}--\num{0.63} near the output, in 14B from \num{0.72}--\num{0.95} to
 \num{0.40}--\num{0.55}, and in Qwen2.5-3B it stays at \num{0.77}--\num{0.94} at every depth.
 
-\subsection{The self direction is causally upstream of the answer}
+\subsection{An evidence-aligned direction causally shifts belief attribution}
 
 Adding the self-belief direction to the residual stream at every token position moves the attribution
 towards the model's own knowledge, dose-dependently, while matched control directions do not; the
@@ -580,7 +583,7 @@ ownership (Supplementary Information).
 
 \subsection{What the repair is}
 
-The dissociations point to one description, at the level the measurements reach. Left to ordinary
+The dissociations point to one description at the level the measurements reach. Left to ordinary
 prose, the model does not treat the two sources separately: the provenance probe answers between
 \num{0.21} and \num{0.77} and the attribution moves with evidence the agent cannot hold. Supplied as a label, the same relation is read out at \num{0.79}--\num{1.00} and it
 carries the answer: in the six core checkpoints swapping it moves the attribution by
@@ -663,26 +666,29 @@ The unlabelled arm reproduces in a second family. In Mistral-7B-Instruct-v0.3 it
 falls from \num{1.23} to \num{-0.01} and \num{0.02} over two replicates, and the nine phrasings that
 state ownership truthfully stay between \num{-0.02} and \num{0.03} (Supplementary Section~8).
 
-The two arms together say what the labels do. At inference a label supplies the separation the answer
+At inference a label supplies the separation the answer
 otherwise lacks; in training it supplies it too, and what transfers afterwards is strongest for the phrasing the
 labels were attached to, with the partial transfer to the unlabelled phrasing measured above. Withheld, whatever the arm learns comes from the text, and a few hundred
-items give a rule that crosses every phrasing we tested, including two that reverse the order.
+items give a rule that crosses all nine ownership-consistent evaluation formats, including two that
+reverse the order.
 
 \subsection{The rule is bounded by the task, not by the phrasing}
 \label{sec:boundary}
 
-A general rule would be that the model works out, from the text, who owns what, in which case it
-should appear on any task that poses the same question.
-Both external evaluations use adapters that are separate runs from the arms above. The first is
-trained on the naturalistic items without labels and evaluated on the classical false-belief battery,
-which shares nothing with those items but the demand: the
+A general rule would be that the model infers ownership from the text, in which case it should appear
+on any task that poses the same question.
+Both external evaluations use adapters trained separately from the arms above; each is identified by
+its checkpoint, its training items and its evaluation records. The first is a
+Qwen2.5-7B adapter trained on the naturalistic items without labels, evaluated on the classical
+false-belief battery (\num{96} records of the six-cell battery used for this transfer test rather than
+the \num{216} analysed above; the baseline is that checkpoint's untrained lure rate there); the battery shares
+nothing with those items but the demand: the
 story states in narrative which moves the agent saw, the question asks where she believes the object
 is, and the egocentric lure is the true location, which is the model's own evidence. That adapter
 raises the egocentric lure rate there (\num{0.208} before training, \num{0.219} to
-\num{0.344} after over four seeds, against \num{0.292} for the random-label control), measured on
-\num{96} records of the six-cell battery rather than the \num{216} analysed above. The second is
-trained on crossed-evidence items from sixteen further domains and evaluated on the normative
-detector task, where ownership is fixed by the
+\num{0.344} after over four seeds, against \num{0.292} for the random-label control). The second is a separately trained Qwen2.5-7B adapter, trained on crossed-evidence items from sixteen
+further domains and evaluated on the normative detector task (\num{192} records), where ownership is
+fixed by the
 structure of the question rather than inferred from prose: it raises accuracy from
 \num{0.59} to \num{0.72}--\num{0.92} over three seeds without reducing the leak
 (\num{0.59}--\num{1.39} against \num{0.40}), and on the naturalistic items, scored on the value words
@@ -694,12 +700,11 @@ report, the question put as what she believes---leaves the lure rate on the batt
 at both seeds against \num{0.208} before training, and it leaves the plain phrasing from which the
 transfer in the previous section was measured at \num{0.33} and \num{0.51}, where the arm trained on
 that phrasing reaches \num{-0.01}. Transfer therefore follows the crossed-evidence task family, across domains,
-formats and evidence orders. A few hundred examples establish a family-specific source-separation skill that generalises across
-phrasings, domains and evidence orders, and not to the two external tasks.
+formats and evidence orders. A few hundred examples therefore establish a family-specific source-separation skill that stops at
+the two external tasks.
 
-That pattern has a name in psychology: a rule carries over to anything the rule covers, whereas a
-response learned from exemplars carries over to what resembles the training items and stops where the
-resemblance does \citep{nosofsky1986attention,rouder2006comparing}. Two independent failures to
+That pattern has a name in psychology: a rule carries over to anything it covers, whereas a response
+learned from exemplars carries over to what resembles the training items \citep{nosofsky1986attention,rouder2006comparing}. Two independent failures to
 transfer, one across the question asked and one across the frame it is asked in, with transfer intact
 across phrasings, domains and evidence orders, are consistent with the second profile---a
 family-specific skill that approximates source separation within the family it was taught on; our
@@ -720,15 +725,15 @@ ownership of each piece of evidence is supplied, the models follow it: the leak 
 factor of up to \num{7.0}, and when the two labels are exchanged the behaviour follows the
 exchange and the leak follows the exchange, reaching \num{5.23} in \cref{tab:labels} and
 \num{6.20} at the largest scale in Supplementary Table~S9. In the untrained models, when ownership must be inferred from prose, the answer moves with evidence the
-agent cannot hold. What separates the two behaviours is whether that relation is stated: given, it is
-read out and it moves the answer about as strongly as the content does; withheld, the same movement
-appears. That is the binding source monitoring names in people, located here by what the prompt
+agent cannot hold. What separates the two behaviours is whether that relation is stated: given, it is read out and moves
+the answer about as strongly as the content; withheld, the same movement appears. That is the binding source monitoring names in people, located here by what the prompt
 supplies rather than by which internal stage computes it.
 
 Three consequences follow. First, accuracy cannot establish whether an attribution excludes evidence
-unavailable to that agent, so crossed-evidence benchmarks should report the leak alongside it. Second, systems that must model what a user knows---tutoring, escalation
+unavailable to that agent, so crossed-evidence tasks should report the leak alongside it. Second, systems that must model what a user knows---tutoring, escalation
 and sign-off as well as explanation and collaborative writing---are exposed to the same bias, and
-capability does not remove it: the largest models leak as much as the mid-sized ones in naturalistic settings. Third, the bias is not a strategy that instruction switches off: the five
+capability does not remove it: naturalistic leakage is \num{0.90} at 32B, \num{0.87} at 7B and
+\num{0.50} at 14B. Third, the bias is not a strategy that instruction switches off: the five
 conditions we tested leave it in place, and the one that asks for her perspective raises it. It is
 visible and manipulable in the network, which makes it a target for intervention rather than
 prompting. A few hundred crossed-evidence examples from
@@ -741,8 +746,8 @@ it can be taught, and it is taught by withholding the labels.
 For practice the marking is cheap and, in the format we tested, effective: one line naming the two
 owners reduces the leak up to \num{7.0}-fold and raises accuracy up to \num{23} points, without
 training or changing the model. Applying the same marking to the normative task reduces the leak in two of three
-models tested (\num{0.42} to \num{0.20} in 14B, \num{0.67} to \num{0.50} in Phi-3.5-mini) but not
-in the third (\num{0.40} to \num{0.37} in 7B), and applying it to the pedagogical items makes the
+models tested; the corresponding reductions were \num{0.22}, \num{0.17} and \num{0.03} in
+Qwen2.5-14B, Phi-3.5-mini and Qwen2.5-7B, respectively. Applying it to the pedagogical items makes the
 private-evidence ratio worse rather than better (\num{0.71} to \num{0.85} in 7B, \num{0.27} to
 \num{0.74} in 14B, \num{0.85} to \num{1.02} in Phi-3.5-mini), with accuracy falling in all three.
 The training route
@@ -752,10 +757,9 @@ deployment that relies on the marking verifies it in the format that deployment 
 crossed-evidence items measured here; and a deployment that trains for the boundary within this
 naturalistic crossed-evidence family withholds the marking from the training items.
 
-A benchmark that
-reports accuracy measures the sign of a weighted average, and a computation that merges the two
-sources can pass it with a high score (\cref{tab:normative}); the quantity that separates such a
-computation from one that keeps the sources apart is the weight on evidence the agent cannot hold. Supplying the boundary then separates a
+In crossed-evidence tasks, accuracy can remain perfect while the attribution margin depends on
+evidence the agent cannot hold (\cref{tab:normative}); the quantity that separates a computation
+that merges the two sources from one that keeps them apart is the weight on that evidence. Supplying the boundary then separates a
 model that can honour an ownership boundary from one that can draw it, and reversing the order of the
 evidence separates a rule about sources from a rule about positions. Three numbers on one item set---the leak,
 its size with a boundary supplied, and its size with the evidence order reversed---place a model on
@@ -763,8 +767,8 @@ the axis this paper measures.
 
 \section{Methods}
 
-\paragraph{Models.} Every checkpoint, its repository revision and the software stack are listed in
-\texttt{ENVIRONMENT.md}, which ships with the source. Open-weight checkpoints were required because the design reads
+\paragraph{Models.} \texttt{ENVIRONMENT.md}, shipped with the source, lists every checkpoint, its
+repository revision and the software stack. Open-weight checkpoints were required because the design reads
 continuous margins and intervenes on residual-stream states, which needs full logit and
 activation access. Qwen2.5-3B/7B/14B/32B-Instruct, Mistral-7B-Instruct-v0.3,
 Phi-3.5-mini-instruct and OLMo-2-7B-Instruct were run in bfloat16 on NVIDIA L40 GPUs with the Hugging Face implementation and each model's chat
@@ -906,16 +910,17 @@ the two coefficients. Accuracy is the sign call that the margin makes: the answe
 positive and B otherwise, so a margin of exactly zero is scored as B, in every table and in every
 training arm; thirteen of the \num{13824} item-condition records behind the format experiment score
 exactly zero, and no reported comparison turns on them. Effects are
-item means with standard errors clustered by domain; ratios use the delta method. Every interval
-quoted here is a 95\% percentile bootstrap whose resampling unit is the level at which the
-observations are exchangeable, and each family of intervals states its unit and its draw count. The
-leak intervals of the labelling experiment resample items, ten thousand draws, which keeps the two
-evidence conditions paired within an item. The naturalistic contamination-ratio intervals and the
-labelling reduction resample the sixteen domains as blocks, two thousand draws, because records
-inside a domain share the domain, the cell and the statement order. The provenance intervals resample
-domains as blocks at ten thousand draws, and the interaction, Chinese and second-action intervals
-resample domains as blocks at four thousand draws. Item-level relations use Spearman correlation and
-rank AUC.
+item means with standard errors clustered by domain, which are the coefficient standard errors
+reported here; a ratio carries its own standard error from the first-order delta method, including the
+covariance between the two coefficients. Wherever an interval is quoted it is a 95\% percentile
+bootstrap, and its resampling unit is the level at which the observations are exchangeable: items, ten
+thousand draws, for the leak intervals of the labelling experiment, which keeps the two evidence
+conditions paired within an item; the sixteen domains as blocks for the labelling reduction and the
+naturalistic ratio (two thousand draws, because records inside a domain share the domain, the cell and
+the statement order), for the provenance intervals (ten thousand draws) and for the interaction,
+Chinese and second-action intervals (four thousand draws). The range across the two independent item
+samples of the normative task is a spread of two observed values, not an interval estimate, and is
+labelled as such. Item-level relations use Spearman correlation and rank AUC.
 
 \section*{Data availability}
 The stimulus version behind each family of reported numbers is listed in Supplementary Table~S15. The stimuli, the per-item margins of every inference experiment and the per-seed summaries of the training arms are available at https://github.com/813319284/NC-LLM-Psych, tagged v1.0 for the version this manuscript reports; the training arms ship as per-seed aggregates together with the command that regenerates the per-item margins. The stimuli and artefacts are released under CC BY 4.0 (LICENSE-DATA in the release). The checkpoints
@@ -953,7 +958,7 @@ C.Y. designed the study, implemented the experiments and analyses, and wrote the
 \section*{Competing interests}
 The authors declare no competing interests.
 
-{\small\setlength{\bibsep}{2pt}
+{\small\setlength{\bibsep}{1pt}
 \bibliographystyle{plainnat}
 \bibliography{refs}}
 

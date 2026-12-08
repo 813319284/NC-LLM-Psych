@@ -69,7 +69,7 @@ cover letter, the availability counts against the live gates. `check_release.py`
 directory to a temporary location and rebuilds it there: the gates, the nine figures and both PDFs.
 
 Coverage of the checks (each exits non-zero on any mismatch):
-358 recomputed results, 410 supplementary-table cells, 448 decimals in the main text, 629 in the supplement, 60 figure-to-table comparisons, and a rebuild of the seven figures and both
+358 recomputed results, 410 supplementary-table cells, 448 decimals in the main text, 632 in the supplement, 60 figure-to-table comparisons, and a rebuild of the seven figures and both
 PDFs that is compared byte for byte where the font stack is unchanged and on the text layer where it
 is not (see the clean-room section below for the split on this machine). These are counts of checks,
 not counts of independent verifications: several checks share an
