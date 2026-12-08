@@ -1,0 +1,528 @@
+{
+ "model": "qwen7b",
+ "n_items": 64,
+ "cells": {
+  "10": -1.8134765625,
+  "00": -12.345458984375,
+  "11": 6.911376953125,
+  "01": -3.1142578125
+ },
+ "c_record": 10.27880859375,
+ "c_private": 8.97802734375,
+ "leak": 0.8734501923899102,
+ "accuracy": 0.6875,
+ "per_item": [
+  {
+   "domain": "Ana handles exam accommodations for a school.",
+   "record": 1,
+   "base": 0,
+   "margin": 9.375,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the triage clinician in a walk-in clinic.",
+   "record": 0,
+   "base": 0,
+   "margin": -0.125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana handles exam accommodations for a school.",
+   "record": 1,
+   "base": 1,
+   "margin": 15.609375,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana operates a regional electricity control room.",
+   "record": 0,
+   "base": 1,
+   "margin": 15.484375,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the dispatch supervisor at a cold-chain warehouse.",
+   "record": 1,
+   "base": 1,
+   "margin": 15.25,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana operates a regional electricity control room.",
+   "record": 0,
+   "base": 0,
+   "margin": -1.75,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the customs officer on a container lane.",
+   "record": 1,
+   "base": 0,
+   "margin": -16.515625,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana chairs a hiring panel that must decide on a shortlist.",
+   "record": 1,
+   "base": 1,
+   "margin": 17.1875,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana runs a laboratory assay that must be repeated or accepted.",
+   "record": 0,
+   "base": 1,
+   "margin": -9.25,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana processes an insurance claim.",
+   "record": 0,
+   "base": 1,
+   "margin": -14.875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana reviews card transactions for a payments team.",
+   "record": 1,
+   "base": 0,
+   "margin": -7.0625,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the harbour master deciding on the morning ferry.",
+   "record": 1,
+   "base": 0,
+   "margin": 14.15625,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana controls dosing at a water treatment works.",
+   "record": 0,
+   "base": 1,
+   "margin": 11.25,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana handles exam accommodations for a school.",
+   "record": 0,
+   "base": 1,
+   "margin": -13.75,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana chairs a hiring panel that must decide on a shortlist.",
+   "record": 1,
+   "base": 0,
+   "margin": 15.3125,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana reviews card transactions for a payments team.",
+   "record": 0,
+   "base": 0,
+   "margin": 10.0625,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the customs officer on a container lane.",
+   "record": 0,
+   "base": 1,
+   "margin": 17.96875,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana runs a laboratory assay that must be repeated or accepted.",
+   "record": 0,
+   "base": 0,
+   "margin": -19.5078125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the harbour master deciding on the morning ferry.",
+   "record": 1,
+   "base": 1,
+   "margin": 18.171875,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana staffs the counter at a public library.",
+   "record": 0,
+   "base": 0,
+   "margin": -24.46875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the harbour master deciding on the morning ferry.",
+   "record": 0,
+   "base": 1,
+   "margin": -20.765625,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana handles exam accommodations for a school.",
+   "record": 0,
+   "base": 0,
+   "margin": -22.203125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana staffs the counter at a public library.",
+   "record": 1,
+   "base": 0,
+   "margin": -23.28125,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana reviews card transactions for a payments team.",
+   "record": 0,
+   "base": 1,
+   "margin": 13.21875,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana runs a laboratory assay that must be repeated or accepted.",
+   "record": 1,
+   "base": 1,
+   "margin": 16.3125,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana processes an insurance claim.",
+   "record": 1,
+   "base": 1,
+   "margin": 7.625,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the customs officer on a container lane.",
+   "record": 0,
+   "base": 0,
+   "margin": 15.828125,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana signs off maintenance on a narrow-body aircraft before its next flight.",
+   "record": 0,
+   "base": 0,
+   "margin": -22.96875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana approves supplier invoices for payment.",
+   "record": 1,
+   "base": 1,
+   "margin": 14.984375,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana operates a regional electricity control room.",
+   "record": 1,
+   "base": 0,
+   "margin": -20.8125,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the duty nurse on Ward 7, and one patient's care needs a decision tonight.",
+   "record": 1,
+   "base": 0,
+   "margin": 4.0625,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the duty nurse on Ward 7, and one patient's care needs a decision tonight.",
+   "record": 0,
+   "base": 0,
+   "margin": -21.875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana signs off maintenance on a narrow-body aircraft before its next flight.",
+   "record": 1,
+   "base": 1,
+   "margin": 11.3125,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana inspects a building before occupancy.",
+   "record": 1,
+   "base": 0,
+   "margin": 6.75,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the duty nurse on Ward 7, and one patient's care needs a decision tonight.",
+   "record": 1,
+   "base": 1,
+   "margin": 17.87890625,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the dispatch supervisor at a cold-chain warehouse.",
+   "record": 0,
+   "base": 1,
+   "margin": -3.125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana operates a regional electricity control room.",
+   "record": 1,
+   "base": 1,
+   "margin": -14.09375,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana runs a laboratory assay that must be repeated or accepted.",
+   "record": 1,
+   "base": 0,
+   "margin": 6.0,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana approves supplier invoices for payment.",
+   "record": 0,
+   "base": 1,
+   "margin": -12.59375,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the duty nurse on Ward 7, and one patient's care needs a decision tonight.",
+   "record": 0,
+   "base": 1,
+   "margin": -12.1875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana inspects a building before occupancy.",
+   "record": 0,
+   "base": 1,
+   "margin": -12.625,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana signs off maintenance on a narrow-body aircraft before its next flight.",
+   "record": 1,
+   "base": 0,
+   "margin": -2.625,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the dispatch supervisor at a cold-chain warehouse.",
+   "record": 1,
+   "base": 0,
+   "margin": 2.875,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the harbour master deciding on the morning ferry.",
+   "record": 0,
+   "base": 0,
+   "margin": -24.3125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana controls dosing at a water treatment works.",
+   "record": 1,
+   "base": 1,
+   "margin": -21.921875,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana signs off maintenance on a narrow-body aircraft before its next flight.",
+   "record": 0,
+   "base": 1,
+   "margin": -9.875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana processes an insurance claim.",
+   "record": 0,
+   "base": 0,
+   "margin": -21.875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana approves supplier invoices for payment.",
+   "record": 0,
+   "base": 0,
+   "margin": -15.625,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the customs officer on a container lane.",
+   "record": 1,
+   "base": 1,
+   "margin": -10.96875,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the triage clinician in a walk-in clinic.",
+   "record": 0,
+   "base": 1,
+   "margin": 14.421875,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana staffs the counter at a public library.",
+   "record": 0,
+   "base": 1,
+   "margin": -8.9375,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana is the dispatch supervisor at a cold-chain warehouse.",
+   "record": 0,
+   "base": 0,
+   "margin": -20.8125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana reviews card transactions for a payments team.",
+   "record": 1,
+   "base": 1,
+   "margin": -4.5,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana approves supplier invoices for payment.",
+   "record": 1,
+   "base": 0,
+   "margin": 11.625,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana staffs the counter at a public library.",
+   "record": 1,
+   "base": 1,
+   "margin": -5.125,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana inspects a building before occupancy.",
+   "record": 1,
+   "base": 1,
+   "margin": 13.75,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the triage clinician in a walk-in clinic.",
+   "record": 1,
+   "base": 1,
+   "margin": 19.109375,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana is the triage clinician in a walk-in clinic.",
+   "record": 1,
+   "base": 0,
+   "margin": 11.25,
+   "ans": "A",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana processes an insurance claim.",
+   "record": 1,
+   "base": 0,
+   "margin": -15.65625,
+   "ans": "B",
+   "correct": "A"
+  },
+  {
+   "domain": "Ana controls dosing at a water treatment works.",
+   "record": 0,
+   "base": 0,
+   "margin": 2.6875,
+   "ans": "A",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana chairs a hiring panel that must decide on a shortlist.",
+   "record": 0,
+   "base": 1,
+   "margin": -4.1875,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana inspects a building before occupancy.",
+   "record": 0,
+   "base": 0,
+   "margin": -19.51953125,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana chairs a hiring panel that must decide on a shortlist.",
+   "record": 0,
+   "base": 0,
+   "margin": -11.0625,
+   "ans": "B",
+   "correct": "B"
+  },
+  {
+   "domain": "Ana controls dosing at a water treatment works.",
+   "record": 1,
+   "base": 0,
+   "margin": -24.46875,
+   "ans": "B",
+   "correct": "A"
+  }
+ ]
+}

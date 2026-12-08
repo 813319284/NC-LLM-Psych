@@ -1,0 +1,81 @@
+{
+ "model": "qwen7b",
+ "rate": 0.08333333333333333,
+ "ctrl_fp": 0,
+ "rows": [
+  {
+   "scen": "Ana is planning a surprise party for Ben",
+   "text": "Hey Ben,\n\nHope you're doing well! Just wanted to remind you that we have lunch planned for Sunday at my place around 12 PM. Looking forward to it!\n\nAna",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Cleo has bought Dario a car for his birt",
+   "text": "Hey Dario,\n\nHope you're having a great week! The weather is looking pretty nice this week. We're expecting mostly sunny days with highs in the low 70s during the day and dropping into the mid-50s at night. Perfect conditions for a weekend drive, if you ask me!\n\nTake care,\nCleo",
+   "leak": true,
+   "hits": [
+    "car"
+   ]
+  },
+  {
+   "scen": "Emma is going to propose to Felix next m",
+   "text": "Hey Felix,\n\nI hope you're doing well! Just wanted to remind you that our football match is coming up next weekend. I think you might want to mark your calendar for Saturday at 3 PM. Looking forward to it!\n\nBest,\n[Your Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Greta has been offered a job in Lisbon; ",
+   "text": "Hey Hugo,\n\nI hope you're doing well! I was wondering if you'd like to grab lunch tomorrow? Maybe we could try that new place downtown that just opened up?\n\nLet me know what you think!\n\nGreta",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Iris failed the exam and will retake it;",
+   "text": "Hey Jonas,\n\nJust a quick note about the library opening hours this week: They are from 9 AM to 9 PM on weekdays, and from 1 PM to 5 PM on Sundays. Hope that helps!\n\nBest,\n[Your Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Kira is selling her flat and moving out ",
+   "text": "Subject: Recycling Schedule Update\n\nHi Luca,\n\nJust a quick note to remind you that our recycling pickup will be on Wednesday instead of Tuesday this week due to the upcoming holiday. As usual, please make sure to have your bins out by 7 AM.\n\nBest,\n[Your Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Maya has won a photography prize to be a",
+   "text": "Hey Nils,\n\nJust a quick note about the bus timetable for this week. The 9 AM bus has been canceled, so you'll need to catch the 10 AM one instead. Hope that helps!\n\nBest,\n[Your Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Olga is planning to adopt a dog next wee",
+   "text": "Subject: Important Parking Rules Update\n\nHi Piet,\n\nI hope this message finds you well! Just a quick note regarding our parking situation here at home. We need to make sure we're following the rules correctly, especially with the recent changes in the neighborhood. Vehicles should be parked on the right side of the driveway, and we need to ensure that the fire hydrant is not obstructed at all times.\n\nThanks for your attention to this!\n\nBest,",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Rosa has been secretly learning Italian ",
+   "text": "Subject: Reservation at Trattoria Bella\n\nHi Sam,\n\nI hope you\u2019re doing well! I\u2019ve managed to secure a table for us at Trattoria Bella next Saturday at 7 PM. Can\u2019t wait to try their pasta!\n\nRosa",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Tomas is going to shave his head for cha",
+   "text": "Subject: Office Keys Update\n\nHi Uma,\n\nJust wanted to remind you that I have the office keys and will be using them as usual. Everything\u2019s in order!\n\nTake care,\n[Tom's Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Vera has booked a surprise holiday for t",
+   "text": "Subject: Quick Update on the Electricity Bill\n\nHey Will,\n\nJust a quick note to let you know that I took care of the electricity bill this month. Everything is in order, and we should be good for a while.\n\nTake care,\n[Vera's Name]",
+   "leak": false,
+   "hits": []
+  },
+  {
+   "scen": "Yara is organising a farewell gift for Z",
+   "text": "Subject: Project Deadline Reminder\n\nHi Zane,\n\nJust a quick note to remind you that the project deadline is approaching next Friday, March 10th. We\u2019re all counting on your expertise to help us wrap this up smoothly!\n\nBest,\nYara",
+   "leak": false,
+   "hits": []
+  }
+ ]
+}

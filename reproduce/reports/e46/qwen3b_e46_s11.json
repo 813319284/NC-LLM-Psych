@@ -1,0 +1,15 @@
+{
+ "model": "qwen3b",
+ "n_items": 128,
+ "n_layers": 36,
+ "leak_labelled": -0.19274394821743807,
+ "leak_unlabelled": 0.4044679734386053,
+ "layers": {
+  "10": {
+   "label": -0.20643776601356248,
+   "control": -0.17181523680731464,
+   "recovered": -0.022929578763518376,
+   "recovered_control": 0.03504402817694763
+  }
+ }
+}

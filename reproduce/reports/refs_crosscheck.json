@@ -1,0 +1,932 @@
+{
+ "premack1978does": {
+  "bib": {
+   "kind": "article",
+   "key": "premack1978does",
+   "title": "Does the chimpanzee have a theory of mind?",
+   "author": "Premack, David and Woodruff, Guy",
+   "journal": "Behavioral and Brain Sciences",
+   "volume": "1",
+   "number": "4",
+   "pages": "515--526",
+   "year": "1978",
+   "doi": "10.1017/S0140525X00076512"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1017/s0140525x00076512",
+   "crossref_title": "Does the chimpanzee have a theory of mind?",
+   "crossref_year": "1978",
+   "crossref_container": "Behavioral and Brain Sciences",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1017/S0140525X00076512",
+   "title": "Does the chimpanzee have a theory of mind?",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "wimmer1983beliefs": {
+  "bib": {
+   "kind": "article",
+   "key": "wimmer1983beliefs",
+   "title": "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception",
+   "author": "Wimmer, Heinz and Perner, Josef",
+   "journal": "Cognition",
+   "volume": "13",
+   "number": "1",
+   "pages": "103--128",
+   "year": "1983",
+   "doi": "10.1016/0010-0277(83)90004-5"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1016/0010-0277(83)90004-5",
+   "crossref_title": "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception",
+   "crossref_year": "1983",
+   "crossref_container": "Cognition",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1016/0010-0277(83)90004-5",
+   "title": "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "baroncohen1985does": {
+  "bib": {
+   "kind": "article",
+   "key": "baroncohen1985does",
+   "title": "Does the autistic child have a ``theory of mind''?",
+   "author": "Baron-Cohen, Simon and Leslie, Alan M and Frith, Uta",
+   "journal": "Cognition",
+   "volume": "21",
+   "number": "1",
+   "pages": "37--46",
+   "year": "1985",
+   "doi": "10.1016/0010-0277(85)90022-8"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1016/0010-0277(85)90022-8",
+   "crossref_title": "Does the autistic child have a “theory of mind” ?",
+   "crossref_year": "1985",
+   "crossref_container": "Cognition",
+   "checks": {
+    "title": false,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": [
+    "title"
+   ]
+  },
+  "final": {
+   "doi": "10.1016/0010-0277(85)90022-8",
+   "title": "Does the autistic child have a “theory of mind” ?",
+   "title_similarity": 0.989,
+   "verified": true
+  }
+ },
+ "epley2004perspective": {
+  "bib": {
+   "kind": "article",
+   "key": "epley2004perspective",
+   "title": "Perspective taking as egocentric anchoring and adjustment",
+   "author": "Epley, Nicholas and Keysar, Boaz and Van Boven, Leaf and Gilovich, Thomas",
+   "journal": "Journal of Personality and Social Psychology",
+   "volume": "87",
+   "number": "3",
+   "pages": "327--339",
+   "year": "2004",
+   "doi": "10.1037/0022-3514.87.3.327"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1037/0022-3514.87.3.327",
+   "crossref_title": "Perspective Taking as Egocentric Anchoring and Adjustment.",
+   "crossref_year": "2004",
+   "crossref_container": "Journal of Personality and Social Psychology",
+   "checks": {
+    "title": false,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": [
+    "title"
+   ]
+  },
+  "final": {
+   "doi": "10.1037/0022-3514.87.3.327",
+   "title": "Perspective Taking as Egocentric Anchoring and Adjustment.",
+   "title_similarity": 0.991,
+   "verified": true
+  }
+ },
+ "keysar2003limits": {
+  "bib": {
+   "kind": "article",
+   "key": "keysar2003limits",
+   "title": "Limits on theory of mind use in adults",
+   "author": "Keysar, Boaz and Lin, Shuhong and Barr, Dale J",
+   "journal": "Cognition",
+   "volume": "89",
+   "number": "1",
+   "pages": "25--41",
+   "year": "2003",
+   "doi": "10.1016/s0010-0277(03)00064-7"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1016/s0010-0277(03)00064-7",
+   "crossref_title": "Limits on theory of mind use in adults",
+   "crossref_year": "2003",
+   "crossref_container": "Cognition",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1016/s0010-0277(03)00064-7",
+   "title": "Limits on theory of mind use in adults",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "royzman2003know": {
+  "bib": {
+   "kind": "article",
+   "key": "royzman2003know",
+   "title": "``{I} know, you know'': Epistemic egocentrism in children and adults",
+   "author": "Royzman, Edward B and Cassidy, Kimberly Wright and Baron, Jonathan",
+   "journal": "Review of General Psychology",
+   "volume": "7",
+   "number": "1",
+   "pages": "38--65",
+   "year": "2003",
+   "doi": "10.1037/1089-2680.7.1.38"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1037/1089-2680.7.1.38",
+   "crossref_title": "“I Know, you Know”: Epistemic Egocentrism in Children and Adults",
+   "crossref_year": "2003",
+   "crossref_container": "Review of General Psychology",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1037/1089-2680.7.1.38",
+   "title": "“I Know, you Know”: Epistemic Egocentrism in Children and Adults",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "kosinski2024evaluating": {
+  "bib": {
+   "kind": "article",
+   "key": "kosinski2024evaluating",
+   "title": "Evaluating large language models in theory of mind tasks",
+   "author": "Kosinski, Michal",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "volume": "121",
+   "number": "45",
+   "pages": "e2405460121",
+   "year": "2024",
+   "doi": "10.1073/pnas.2405460121"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1073/pnas.2405460121",
+   "crossref_title": "Evaluating large language models in theory of mind tasks",
+   "crossref_year": "2024",
+   "crossref_container": "Proceedings of the National Academy of Sciences",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1073/pnas.2405460121",
+   "title": "Evaluating large language models in theory of mind tasks",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "strachan2024testing": {
+  "bib": {
+   "kind": "article",
+   "key": "strachan2024testing",
+   "title": "Testing theory of mind in large language models and humans",
+   "author": "Strachan, James W A and Albergo, Dalila and Borghini, Giulia and Pansardi, Oriana and Scaliti, Eugenio and Gupta, Saurabh and Saxena, Krati and Rufo, Alessandro and Panzeri, Stefano and Manzi, Guido and Graziano, Michael S A and Becchio, Cristina",
+   "journal": "Nature Human Behaviour",
+   "volume": "8",
+   "pages": "1285--1295",
+   "year": "2024",
+   "doi": "10.1038/s41562-024-01882-z"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1038/s41562-024-01882-z",
+   "crossref_title": "Testing theory of mind in large language models and humans",
+   "crossref_year": "2024",
+   "crossref_container": "Nature Human Behaviour",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1038/s41562-024-01882-z",
+   "title": "Testing theory of mind in large language models and humans",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "sap2022neural": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "sap2022neural",
+   "title": "Neural theory-of-mind? {O}n the limits of social intelligence in large {LM}s",
+   "author": "Sap, Maarten and Le Bras, Ronan and Fried, Daniel and Choi, Yejin",
+   "booktitle": "Proceedings of EMNLP",
+   "year": "2022",
+   "doi": "10.18653/v1/2022.emnlp-main.248"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/2022.emnlp-main.248",
+   "crossref_title": "Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs",
+   "crossref_year": "2022",
+   "crossref_container": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.18653/v1/2022.emnlp-main.248",
+   "title": "Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "ullman2023large": {
+  "bib": {
+   "kind": "article",
+   "key": "ullman2023large",
+   "title": "Large language models fail on trivial alterations to theory-of-mind tasks",
+   "author": "Ullman, Tomer",
+   "journal": "arXiv:2302.08399",
+   "year": "2023",
+   "doi": "10.48550/arXiv.2302.08399"
+  },
+  "first_pass": {
+   "crossref_doi": "10.2139/ssrn.6544462",
+   "crossref_title": "Do Large Language Models Fail Where Humans Fail? A Behavioral Comparison on Human-Calibrated Reasoning Tasks",
+   "crossref_year": "2026",
+   "crossref_container": "",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.48550/arXiv.2302.08399",
+   "title": "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "zhu2024language": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "zhu2024language",
+   "title": "Language models represent beliefs of self and others",
+   "author": "Zhu, Wentao and Zhang, Zhining and Wang, Yizhou",
+   "booktitle": "Proceedings of the 41st International Conference on Machine Learning",
+   "series": "PMLR",
+   "volume": "235",
+   "year": "2024",
+   "no_doi_reason": "PMLR volume 235 does not register DOIs"
+  },
+  "first_pass": {
+   "crossref_doi": "10.31234/osf.io/bphc9",
+   "crossref_title": "Preschoolers represent others’ false beliefs about emotions",
+   "crossref_year": "2020",
+   "crossref_container": "",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": null,
+   "verified": false,
+   "reason": "PMLR volume 235 does not register DOIs"
+  }
+ },
+ "bortoletto2025brittle": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "bortoletto2025brittle",
+   "title": "Brittle minds, fixable activations: Understanding belief representations in language models",
+   "author": "Bortoletto, Matteo and Ruhdorfer, Constantin and Shi, Lei and Bulling, Andreas",
+   "booktitle": "Findings of EMNLP",
+   "pages": "22521--22543",
+   "year": "2025",
+   "doi": "10.18653/v1/2025.findings-emnlp.1226"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/2025.findings-emnlp.1226",
+   "crossref_title": "Brittle Minds, Fixable Activations: Understanding Belief Representations in Language Models",
+   "crossref_year": "2025",
+   "crossref_container": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.18653/v1/2025.findings-emnlp.1226",
+   "title": "Brittle Minds, Fixable Activations: Understanding Belief Representations in Language Models",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "aoki2025testing": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "aoki2025testing",
+   "title": "Testing simulation theory in {LLM}s' theory of mind",
+   "author": "Aoki, Koshiro and Kawahara, Daisuke",
+   "booktitle": "Proceedings of IJCNLP-AACL Student Research Workshop",
+   "year": "2025",
+   "doi": "10.18653/v1/2025.ijcnlp-srw.9"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/2025.ijcnlp-srw.9",
+   "crossref_title": "Testing Simulation Theory in LLMs’ Theory of Mind",
+   "crossref_year": "2025",
+   "crossref_container": "The 14th International Joint Conference on Natural Language Processing and The 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.18653/v1/2025.ijcnlp-srw.9",
+   "title": "Testing Simulation Theory in LLMs’ Theory of Mind",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "turpin2023language": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "turpin2023language",
+   "title": "Language models don't always say what they think: Unfaithful explanations in chain-of-thought prompting",
+   "author": "Turpin, Miles and Michael, Julian and Perez, Ethan and Bowman, Samuel R",
+   "booktitle": "Advances in Neural Information Processing Systems",
+   "year": "2023",
+   "doi": "10.52202/075280-3275"
+  },
+  "first_pass": {
+   "crossref_doi": "10.52202/075280-3275",
+   "crossref_title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "crossref_year": "2023",
+   "crossref_container": "Advances in Neural Information Processing Systems 36",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.52202/075280-3275",
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "turner2023activation": {
+  "bib": {
+   "kind": "article",
+   "key": "turner2023activation",
+   "title": "Activation addition: Steering language models without optimization",
+   "author": "Turner, Alexander Matt and Thiergart, Lisa and Leech, Gavin and Udell, David and Vazquez, Juan J and Mini, Ulisse and MacDiarmid, Monte",
+   "journal": "arXiv:2308.10248",
+   "year": "2023",
+   "no_doi_reason": "the arXiv record 2308.10248 was retitled, so no DOI matches the cited title"
+  },
+  "first_pass": {
+   "crossref_doi": "10.32388/txdb7t",
+   "crossref_title": "Review of: \"Improving Instruction-Following in Language Models through Activation Steering\"",
+   "crossref_year": "2024",
+   "crossref_container": "",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": null,
+   "verified": false,
+   "reason": "the arXiv record 2308.10248 was retitled, so no DOI matches the cited title"
+  }
+ },
+ "zou2023representation": {
+  "bib": {
+   "kind": "article",
+   "key": "zou2023representation",
+   "title": "Representation engineering: A top-down approach to {AI} transparency",
+   "author": "Zou, Andy and Phan, Long and Chen, Sarah and Campbell, James and Guo, Phillip and Ren, Richard and Pan, Alexander and Yin, Xuwang and Mazeika, Mantas and Dombrowski, Ann-Kathrin and others",
+   "journal": "arXiv:2310.01405",
+   "year": "2023",
+   "doi": "10.48550/arXiv.2310.01405"
+  },
+  "first_pass": {
+   "crossref_doi": "10.33915/etd.11970",
+   "crossref_title": "Reservoir Simulation of the Volve Oil field using AI-based Top-Down Modeling Approach",
+   "crossref_year": "",
+   "crossref_container": "",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.48550/arXiv.2310.01405",
+   "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "kadavath2022language": {
+  "bib": {
+   "kind": "article",
+   "key": "kadavath2022language",
+   "title": "Language models (mostly) know what they know",
+   "author": "Kadavath, Saurav and Conerly, Tom and Askell, Amanda and Henighan, Tom and Drain, Dawn and Perez, Ethan and Schiefer, Nicholas and Hatfield-Dodds, Zac and DasSarma, Nova and Tran-Johnson, Eli and others",
+   "journal": "arXiv:2207.05221",
+   "year": "2022",
+   "doi": "10.48550/arXiv.2207.05221"
+  },
+  "first_pass": {
+   "crossref_doi": "10.54846/am2025/s7-3",
+   "crossref_title": "Mycoplasma hyosynoviae: What we know (and mostly what we do not know)",
+   "crossref_year": "",
+   "crossref_container": "AASV Pre-Conference Seminars",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.48550/arXiv.2207.05221",
+   "title": "Language Models (Mostly) Know What They Know",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "binder2024looking": {
+  "bib": {
+   "kind": "article",
+   "key": "binder2024looking",
+   "title": "Looking inward: Language models can learn about themselves by introspection",
+   "author": "Binder, Felix J and Chua, James and Korbak, Tomek and Sleight, Henry and Hughes, John and Long, Robert and Perez, Ethan and Turpin, Miles and Evans, Owain",
+   "journal": "arXiv:2410.13787",
+   "year": "2024",
+   "doi": "10.48550/arXiv.2410.13787"
+  },
+  "first_pass": {
+   "crossref_doi": "10.31234/osf.io/bk6s2_v1",
+   "crossref_title": "What language models say about themselves can mislead users: evidence from schizotypy scales",
+   "crossref_year": "2026",
+   "crossref_container": "",
+   "checks": {
+    "title": false,
+    "author": false,
+    "year": false,
+    "container": false,
+    "page": true
+   },
+   "mismatch": [
+    "title",
+    "author",
+    "year",
+    "container"
+   ]
+  },
+  "final": {
+   "doi": "10.48550/arXiv.2410.13787",
+   "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "baker2017rationale": {
+  "bib": {
+   "kind": "article",
+   "key": "baker2017rationale",
+   "title": "Rational quantitative attribution of beliefs, desires and percepts in human mentalizing",
+   "author": "Baker, Chris L and Jara-Ettinger, Julian and Saxe, Rebecca and Tenenbaum, Joshua B",
+   "journal": "Nature Human Behaviour",
+   "volume": "1",
+   "number": "4",
+   "pages": "0064",
+   "year": "2017",
+   "doi": "10.1038/s41562-017-0064"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1038/s41562-017-0064",
+   "crossref_title": "Rational quantitative attribution of beliefs, desires and percepts in human mentalizing",
+   "crossref_year": "2017",
+   "crossref_container": "Nature Human Behaviour",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1038/s41562-017-0064",
+   "title": "Rational quantitative attribution of beliefs, desires and percepts in human mentalizing",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "johnson1993source": {
+  "bib": {
+   "kind": "article",
+   "key": "johnson1993source",
+   "title": "Source monitoring",
+   "author": "Johnson, Marcia K. and Hashtroudi, Shahin and Lindsay, D. Stephen",
+   "journal": "Psychological Bulletin",
+   "volume": "114",
+   "number": "1",
+   "pages": "3--28",
+   "year": "1993",
+   "doi": "10.1037/0033-2909.114.1.3"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1037/0033-2909.114.1.3",
+   "crossref_title": "Source monitoring.",
+   "crossref_year": "1993",
+   "crossref_container": "Psychological Bulletin",
+   "checks": {
+    "title": false,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": [
+    "title"
+   ]
+  },
+  "final": {
+   "doi": "10.1037/0033-2909.114.1.3",
+   "title": "Source monitoring.",
+   "title_similarity": 0.971,
+   "verified": true
+  }
+ },
+ "mitchell2009source": {
+  "bib": {
+   "kind": "article",
+   "key": "mitchell2009source",
+   "title": "Source monitoring 15 years later: what have we learned from {fMRI} about the neural mechanisms of source memory?",
+   "author": "Mitchell, Karen J. and Johnson, Marcia K.",
+   "journal": "Psychological Bulletin",
+   "volume": "135",
+   "number": "4",
+   "pages": "638--677",
+   "year": "2009",
+   "doi": "10.1037/a0015849"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1037/a0015849",
+   "crossref_title": "Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory?",
+   "crossref_year": "2009",
+   "crossref_container": "Psychological Bulletin",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1037/a0015849",
+   "title": "Source monitoring 15 years later: What have we learned from fMRI about the neural mechanisms of source memory?",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "nosofsky1986attention": {
+  "bib": {
+   "kind": "article",
+   "key": "nosofsky1986attention",
+   "title": "Attention, similarity, and the identification--categorization relationship",
+   "author": "Nosofsky, Robert M.",
+   "journal": "Journal of Experimental Psychology: General",
+   "volume": "115",
+   "number": "1",
+   "pages": "39--57",
+   "year": "1986",
+   "doi": "10.1037/0096-3445.115.1.39"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1037/0096-3445.115.1.39",
+   "crossref_title": "Attention, similarity, and the identification–categorization relationship.",
+   "crossref_year": "1986",
+   "crossref_container": "Journal of Experimental Psychology: General",
+   "checks": {
+    "title": false,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": [
+    "title"
+   ]
+  },
+  "final": {
+   "doi": "10.1037/0096-3445.115.1.39",
+   "title": "Attention, similarity, and the identification–categorization relationship.",
+   "title_similarity": 0.973,
+   "verified": true
+  }
+ },
+ "rouder2006comparing": {
+  "bib": {
+   "kind": "article",
+   "key": "rouder2006comparing",
+   "title": "Comparing exemplar- and rule-based theories of categorization",
+   "author": "Rouder, Jeffrey N. and Ratcliff, Roger",
+   "journal": "Current Directions in Psychological Science",
+   "volume": "15",
+   "number": "1",
+   "pages": "9--13",
+   "year": "2006",
+   "doi": "10.1111/j.0963-7214.2006.00397.x"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1111/j.0963-7214.2006.00397.x",
+   "crossref_title": "Comparing Exemplar- and Rule-Based Theories of Categorization",
+   "crossref_year": "2006",
+   "crossref_container": "Current Directions in Psychological Science",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1111/j.0963-7214.2006.00397.x",
+   "title": "Comparing Exemplar- and Rule-Based Theories of Categorization",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "jung2024perceptions": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "jung2024perceptions",
+   "title": "Perceptions to Beliefs: Exploring Precursory Inferences for Theory of Mind in Large Language Models",
+   "author": "Jung, Chani and Kim, Dongkwan and Jin, Jiho and Kim, Jiseon and Seonwoo, Yeon and Choi, Yejin and Oh, Alice and Kim, Hyunwoo",
+   "booktitle": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+   "pages": "19794--19809",
+   "year": "2024",
+   "address": "Miami, Florida, USA",
+   "publisher": "Association for Computational Linguistics",
+   "doi": "10.18653/v1/2024.emnlp-main.1105"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/2024.emnlp-main.1105",
+   "crossref_title": "Perceptions to Beliefs: Exploring Precursory Inferences for Theory of Mind in Large Language Models",
+   "crossref_year": "2024",
+   "crossref_container": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.18653/v1/2024.emnlp-main.1105",
+   "title": "Perceptions to Beliefs: Exploring Precursory Inferences for Theory of Mind in Large Language Models",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "kim2023fantom": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "kim2023fantom",
+   "title": "{FANT}o{M}: A Benchmark for Stress-testing Machine Theory of Mind in Interactions",
+   "author": "Kim, Hyunwoo and Sclar, Melanie and Zhou, Xuhui and Sap, Maarten",
+   "booktitle": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "pages": "14397--14413",
+   "year": "2023",
+   "publisher": "Association for Computational Linguistics",
+   "doi": "10.18653/v1/2023.emnlp-main.890"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/2023.emnlp-main.890",
+   "crossref_title": "FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions",
+   "crossref_year": "2023",
+   "crossref_container": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.18653/v1/2023.emnlp-main.890",
+   "title": "FANToM: A Benchmark for Stress-testing Machine Theory of Mind in Interactions",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "suzgun2025belief": {
+  "bib": {
+   "kind": "article",
+   "key": "suzgun2025belief",
+   "title": "Language models cannot reliably distinguish belief from knowledge and fact",
+   "author": "Suzgun, Mirac and Gur, Tom and Bianchi, Federico and others",
+   "journal": "Nature Machine Intelligence",
+   "year": "2025",
+   "doi": "10.1038/s42256-025-01113-8"
+  },
+  "first_pass": {
+   "crossref_doi": "10.1038/s42256-025-01113-8",
+   "crossref_title": "Language models cannot reliably distinguish belief from knowledge and fact",
+   "crossref_year": "2025",
+   "crossref_container": "Nature Machine Intelligence",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": true
+   },
+   "mismatch": []
+  },
+  "final": {
+   "doi": "10.1038/s42256-025-01113-8",
+   "title": "Language models cannot reliably distinguish belief from knowledge and fact",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ },
+ "le2019revisiting": {
+  "bib": {
+   "kind": "inproceedings",
+   "key": "le2019revisiting",
+   "title": "Revisiting the Evaluation of Theory of Mind through Question Answering",
+   "author": "Le, Matthew and Boureau, Y-Lan and Nickel, Maximilian",
+   "booktitle": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+   "pages": "5872--5877",
+   "year": "2019",
+   "address": "Hong Kong, China",
+   "publisher": "Association for Computational Linguistics",
+   "doi": "10.18653/v1/D19-1598"
+  },
+  "first_pass": {
+   "crossref_doi": "10.18653/v1/d19-1598",
+   "crossref_title": "Revisiting the Evaluation of Theory of Mind through Question Answering",
+   "crossref_year": "2019",
+   "crossref_container": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+   "checks": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "page": false
+   },
+   "mismatch": [
+    "page"
+   ]
+  },
+  "final": {
+   "doi": "10.18653/v1/D19-1598",
+   "title": "Revisiting the Evaluation of Theory of Mind through Question Answering",
+   "title_similarity": 1.0,
+   "verified": true
+  }
+ }
+}

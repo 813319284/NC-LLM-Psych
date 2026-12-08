@@ -1,0 +1,30 @@
+{
+ "model": "mistral7b",
+ "before": {
+  "n": 96,
+  "lure": 0.3645833333333333,
+  "acc": 0.6354166666666666,
+  "mean_margin": 0.9062816500663757
+ },
+ "after": {
+  "n": 96,
+  "lure": 0.4270833333333333,
+  "acc": 0.5729166666666666,
+  "mean_margin": 1.1614005801578362
+ },
+ "n_train": 128,
+ "random_labels": false,
+ "args": {
+  "model": "mistral7b",
+  "gpu": "2",
+  "n_per_cell": 4,
+  "epochs": 3,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "seed": 5,
+  "random_labels": false,
+  "cell": 16,
+  "out": ""
+ }
+}

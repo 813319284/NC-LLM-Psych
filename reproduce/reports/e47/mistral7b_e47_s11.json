@@ -1,0 +1,72 @@
+{
+ "model": "mistral7b",
+ "n_items": 128,
+ "leak_unlabelled": 1.2985210278443362,
+ "leak_labelled": 0.7251267923110638,
+ "layers": {
+  "1": {
+   "patch": 1.3632045464184233,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.165453164783133,
+   "recovered": -0.11280810752122333,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.23207045836002596
+  },
+  "5": {
+   "patch": 1.6623251547810136,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.1912303039949068,
+   "recovered": -0.6344746849405097,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.18711510719957983
+  },
+  "10": {
+   "patch": 1.298353090938022,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.3030984604645752,
+   "recovered": 0.00029288209735476076,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.007983046107852622
+  },
+  "14": {
+   "patch": 1.226389444222311,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.2196969696969697,
+   "recovered": 0.1257975388520269,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.1374692197141779
+  },
+  "18": {
+   "patch": 1.2846107423053712,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.2790472736065772,
+   "recovered": 0.024259548975109697,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.033962242783358056
+  },
+  "22": {
+   "patch": 1.290395117250241,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.2852889103492677,
+   "recovered": 0.014171594499093379,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.02307682337050745
+  },
+  "27": {
+   "patch": 1.2899561901671264,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.2900552486187846,
+   "recovered": 0.014937083678987984,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.014764325660996882
+  },
+  "31": {
+   "patch": 1.2985210278443362,
+   "identity": 1.2985210278443362,
+   "shuffled": 1.2985210278443362,
+   "recovered": -0.0,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.0
+  }
+ }
+}

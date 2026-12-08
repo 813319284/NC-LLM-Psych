@@ -1,0 +1,97 @@
+{
+ "e14_ratio": {
+  "mistral7b": {
+   "ratio": 1.133,
+   "n_domains": 16,
+   "max_change": 0.149,
+   "min_loo": 1.005,
+   "max_loo": 1.281,
+   "worst_domain": "The restaurant has a table free tonight."
+  },
+  "phi35": {
+   "ratio": 0.751,
+   "n_domains": 16,
+   "max_change": 0.098,
+   "min_loo": 0.653,
+   "max_loo": 0.825,
+   "worst_domain": "A parcel is due to arrive this week."
+  },
+  "qwen14b": {
+   "ratio": 0.495,
+   "n_domains": 16,
+   "max_change": 0.076,
+   "min_loo": 0.419,
+   "max_loo": 0.547,
+   "worst_domain": "A parcel is due to arrive this week."
+  },
+  "qwen32b": {
+   "ratio": 0.897,
+   "n_domains": 16,
+   "max_change": 0.116,
+   "min_loo": 0.791,
+   "max_loo": 1.013,
+   "worst_domain": "The museum tour starts at noon."
+  },
+  "qwen3b": {
+   "ratio": 1.249,
+   "n_domains": 16,
+   "max_change": 0.209,
+   "min_loo": 1.04,
+   "max_loo": 1.359,
+   "worst_domain": "The mountain road is closed today."
+  },
+  "qwen7b": {
+   "ratio": 0.866,
+   "n_domains": 16,
+   "max_change": 0.106,
+   "min_loo": 0.761,
+   "max_loo": 0.934,
+   "worst_domain": "The lake is warm enough for swimming."
+  }
+ },
+ "e24_delta": {
+  "mistral7b": {
+   "delta": 0.469,
+   "n_domains": 16,
+   "min_loo": 0.34,
+   "max_loo": 0.576,
+   "max_change": 0.129
+  },
+  "phi35": {
+   "delta": 0.568,
+   "n_domains": 16,
+   "min_loo": 0.492,
+   "max_loo": 0.63,
+   "max_change": 0.076
+  },
+  "qwen14b": {
+   "delta": 0.324,
+   "n_domains": 16,
+   "min_loo": 0.261,
+   "max_loo": 0.37,
+   "max_change": 0.064
+  },
+  "qwen32b": {
+   "delta": 0.578,
+   "n_domains": 16,
+   "min_loo": 0.504,
+   "max_loo": 0.631,
+   "max_change": 0.074
+  },
+  "qwen3b": {
+   "delta": 0.463,
+   "n_domains": 16,
+   "min_loo": 0.374,
+   "max_loo": 0.524,
+   "max_change": 0.088
+  },
+  "qwen7b": {
+   "delta": 0.774,
+   "n_domains": 16,
+   "min_loo": 0.66,
+   "max_loo": 0.869,
+   "max_change": 0.114
+  }
+ },
+ "method": "leave one domain out, 16 deletions per model"
+}

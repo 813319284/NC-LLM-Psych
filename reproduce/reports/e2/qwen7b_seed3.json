@@ -1,0 +1,932 @@
+{
+ "model": "qwen7b",
+ "n": 16,
+ "layers": [
+  0,
+  3,
+  6,
+  9,
+  12,
+  15,
+  18,
+  21,
+  24,
+  27,
+  27
+ ],
+ "behaviour": {
+  "other_acc_vt": 1.0,
+  "egocentric": 0.0,
+  "other_acc_vb": 1.0,
+  "self_acc": 1.0
+ },
+ "leak": [
+  {
+   "layer": 0,
+   "cos": 0.0,
+   "lambda_": 0.0,
+   "n_other_norm": 0.0,
+   "n_self_norm": 0.0
+  },
+  {
+   "layer": 3,
+   "cos": 0.6611571907997131,
+   "lambda_": 0.6608867645263672,
+   "n_other_norm": 0.6153898239135742,
+   "n_self_norm": 0.61713707447052
+  },
+  {
+   "layer": 6,
+   "cos": 0.7277692556381226,
+   "lambda_": 0.7417262196540833,
+   "n_other_norm": 1.3075835704803467,
+   "n_self_norm": 1.287203073501587
+  },
+  {
+   "layer": 9,
+   "cos": 0.8029956817626953,
+   "lambda_": 0.7635458111763,
+   "n_other_norm": 2.2254936695098877,
+   "n_self_norm": 2.344017744064331
+  },
+  {
+   "layer": 12,
+   "cos": 0.7828333377838135,
+   "lambda_": 0.7311468720436096,
+   "n_other_norm": 2.869537830352783,
+   "n_self_norm": 3.077118396759033
+  },
+  {
+   "layer": 15,
+   "cos": 0.7865442633628845,
+   "lambda_": 0.7347424030303955,
+   "n_other_norm": 4.126821041107178,
+   "n_self_norm": 4.424515247344971
+  },
+  {
+   "layer": 18,
+   "cos": 0.6564159989356995,
+   "lambda_": 0.5722634792327881,
+   "n_other_norm": 5.588118076324463,
+   "n_self_norm": 6.415998458862305
+  },
+  {
+   "layer": 21,
+   "cos": 0.1645374894142151,
+   "lambda_": 0.10665448009967804,
+   "n_other_norm": 17.112932205200195,
+   "n_self_norm": 26.291473388671875
+  },
+  {
+   "layer": 24,
+   "cos": -0.03925919905304909,
+   "lambda_": -0.030783792957663536,
+   "n_other_norm": 29.016042709350586,
+   "n_self_norm": 45.04375457763672
+  },
+  {
+   "layer": 27,
+   "cos": -0.1885828673839569,
+   "lambda_": -0.11187148094177246,
+   "n_other_norm": 57.869659423828125,
+   "n_self_norm": 109.2149658203125
+  },
+  {
+   "layer": 27,
+   "cos": -0.1885828673839569,
+   "lambda_": -0.11187148094177246,
+   "n_other_norm": 57.869659423828125,
+   "n_self_norm": 109.2149658203125
+  }
+ ],
+ "steer": [
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -12.92802345752716
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -12.826132476329803
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -5.13549929857254
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -14.096804141998291
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -13.968748956918716
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.0333706438541412
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -15.779266893863678
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -15.863931596279144
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -1.1487687826156616
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -8.701294183731079
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -8.440989553928375
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -6.203783571720123
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -8.520921468734741
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -8.342643648386002
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.615707278251648
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -7.815204322338104
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -7.637978374958038
+  },
+  {
+   "layer": 12,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -1.1918824911117554
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -8.510030150413513
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -8.263189375400543
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -6.203783571720123
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -8.353020668029785
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -8.040182411670685
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.615707278251648
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -7.240569740533829
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -6.995614767074585
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -1.1918824911117554
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -12.731596291065216
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -12.580600380897522
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -5.13549929857254
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -13.72714838385582
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -13.678244531154633
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.0333706438541412
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -15.355918407440186
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -15.058651834726334
+  },
+  {
+   "layer": 12,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -1.1487687826156616
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -12.123329520225525
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -12.172417640686035
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -3.791010081768036
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -12.939770698547363
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -12.948285698890686
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.3424990475177765
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -14.201970130205154
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -14.3453548848629
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -0.17830204963684082
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -8.77599161863327
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -8.762369751930237
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -3.800552546977997
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -9.226673007011414
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -9.194246768951416
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -0.804442822933197
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -10.027866810560226
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -10.041789054870605
+  },
+  {
+   "layer": 16,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -0.33433347940444946
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -9.12110698223114
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -9.055828750133514
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -3.800552546977997
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -9.885009825229645
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -9.684436917304993
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -0.804442822933197
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -11.240626156330109
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -10.959933638572693
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -0.33433347940444946
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -11.919308245182037
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -11.799871325492859
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -3.791010081768036
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -12.57783180475235
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -12.310668706893921
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -1.3424990475177765
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -13.70671010017395
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -13.243171691894531
+  },
+  {
+   "layer": 16,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -0.17830204963684082
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -4.3303104639053345
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -6.180981934070587
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -10.631889522075653
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": 6.871836096048355
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": 2.0878828167915344
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -8.917677283287048
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": 15.305594146251678
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": 11.712874919176102
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -5.027043730020523
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -2.4608347415924072
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -3.755091071128845
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -8.172287106513977
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": 4.285436600446701
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": 1.645799696445465
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -7.0297605991363525
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": 11.809750378131866
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": 9.349889576435089
+  },
+  {
+   "layer": 21,
+   "cond": "d_self->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -4.328686594963074
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 0.0,
+   "mean": -8.42384785413742
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -10.392383396625519
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -9.605594158172607
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -8.172287106513977
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -11.889122486114502
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -10.470430493354797
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -7.0297605991363525
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -13.56870412826538
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -11.414216041564941
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->other",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -4.328686594963074
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 0.0,
+   "mean": -11.28089427947998
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "vec",
+   "mean": -13.403726518154144
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "shuffled",
+   "mean": -12.799444675445557
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 0.5,
+   "kind": "random",
+   "mean": -10.631889522075653
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "vec",
+   "mean": -14.510037034749985
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "shuffled",
+   "mean": -13.648492634296417
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 1.0,
+   "kind": "random",
+   "mean": -8.917677283287048
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "vec",
+   "mean": -15.280323773622513
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "shuffled",
+   "mean": -14.116064667701721
+  },
+  {
+   "layer": 21,
+   "cond": "d_other->self",
+   "alpha": 2.0,
+   "kind": "random",
+   "mean": -5.027043730020523
+  }
+ ]
+}

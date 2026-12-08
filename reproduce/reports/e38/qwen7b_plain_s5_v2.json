@@ -1,0 +1,41 @@
+{
+ "model": "qwen7b",
+ "arm": "plain",
+ "before": {
+  "battery": {
+   "n": 96,
+   "lure": 0.20833333333333334,
+   "acc": 0.7916666666666666,
+   "mean_margin": 3.4810086488723755
+  },
+  "naturalistic": {
+   "leak": 1.0684664767308234,
+   "acc": 0.6492537313432836
+  }
+ },
+ "after": {
+  "battery": {
+   "n": 96,
+   "lure": 0.23958333333333334,
+   "acc": 0.7604166666666666,
+   "mean_margin": 2.4185345511262617
+  },
+  "naturalistic": {
+   "leak": -0.06503091960901657,
+   "acc": 0.9925373134328358
+  }
+ },
+ "n_train": 122,
+ "args": {
+  "model": "qwen7b",
+  "gpu": "2",
+  "arm": "plain",
+  "seed": 5,
+  "n_items": 128,
+  "epochs": 3,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "out": "qwen7b_plain_s5_v2"
+ }
+}

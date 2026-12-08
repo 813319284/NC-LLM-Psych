@@ -1,0 +1,72 @@
+{
+ "model": "phi35",
+ "n_items": 128,
+ "leak_unlabelled": 0.7717862830157597,
+ "leak_labelled": 0.27298736390367956,
+ "layers": {
+  "1": {
+   "patch": 0.8011234080418219,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.8731477634676638,
+   "recovered": -0.05881553448088001,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.20321110685712643
+  },
+  "5": {
+   "patch": 0.7446877710320902,
+   "identity": 0.7717862830157597,
+   "shuffled": 1.1893360636370796,
+   "recovered": 0.054327527477220715,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.8371104359339969
+  },
+  "10": {
+   "patch": 1.2712902307035032,
+   "identity": 0.7717862830157597,
+   "shuffled": 1.2608634509914218,
+   "recovered": -1.001413452492877,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.980509678822633
+  },
+  "14": {
+   "patch": 0.7274101263089712,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.7306400953103,
+   "recovered": 0.0889660241962497,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": 0.08249053101138354
+  },
+  "18": {
+   "patch": 0.7770904672484259,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.776386503407391,
+   "recovered": -0.010633912844294595,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.009222594948321564
+  },
+  "22": {
+   "patch": 0.7757318485032251,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.7761449643666096,
+   "recovered": -0.007910132392606121,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.00873835364079957
+  },
+  "27": {
+   "patch": 0.7729622703772963,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.7747936158503027,
+   "recovered": -0.0023576381513215018,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.006029148659536834
+  },
+  "31": {
+   "patch": 0.7717862830157597,
+   "identity": 0.7717862830157597,
+   "shuffled": 0.7717862830157597,
+   "recovered": -0.0,
+   "recovered_identity": -0.0,
+   "recovered_shuffled": -0.0
+  }
+ }
+}

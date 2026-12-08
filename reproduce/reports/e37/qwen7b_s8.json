@@ -1,0 +1,30 @@
+{
+ "model": "qwen7b",
+ "before": {
+  "n": 96,
+  "lure": 0.20833333333333334,
+  "acc": 0.7916666666666666,
+  "mean_margin": 3.4810086488723755
+ },
+ "after": {
+  "n": 96,
+  "lure": 0.21875,
+  "acc": 0.78125,
+  "mean_margin": 2.200269009297093
+ },
+ "n_train": 128,
+ "random_labels": false,
+ "args": {
+  "model": "qwen7b",
+  "gpu": "1",
+  "n_per_cell": 4,
+  "epochs": 3,
+  "lr": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "seed": 8,
+  "random_labels": false,
+  "cell": 16,
+  "out": ""
+ }
+}

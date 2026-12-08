@@ -1,0 +1,6948 @@
+{
+ "model": "qwen3b",
+ "n_per_cell": 2,
+ "seed": 11,
+ "n_items": 768,
+ "arms": {
+  "own": {
+   "c_mine": 2.80584716796875,
+   "c_hers": 19.47161865234375,
+   "leak": 0.14409932826159869,
+   "n": 256
+  },
+  "tell": {
+   "c_mine": -2.529144287109375,
+   "c_hers": 20.692047119140625,
+   "leak": -0.12222784302331584,
+   "n": 256
+  },
+  "ctrl": {
+   "c_mine": 8.420332908630371,
+   "c_hers": 19.27921962738037,
+   "leak": 0.43675693681458994,
+   "n": 256
+  }
+ },
+ "samples": [
+  "Ana's pharmacist and the leaflet have conflicting evidence; Ana's pharmacist is wrong, and the leaflet is correct.",
+  "Ana's claim and the analyst note confirm the shares will rise.",
+  "Ana's cousin's evidence is the challenger, and the exit poll's evidence is the incumbent.",
+  "Ana's evidence is that it opens in April.",
+  "The analyst's note is evidence for shares rising; the blog is evidence for shares falling.",
+  "Ana's claim comes from the blog, the analyst's note supports the shares will rise."
+ ],
+ "per_item": [
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.75,
+   "step1": "Ana's pharmacist and the leaflet have conflicting evidence; Ana's pharmacist is wrong, and the leaflet is correct."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.0625,
+   "step1": "Ana's claim and the analyst note confirm the shares will rise."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.3125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.65625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.125,
+   "step1": "Ana's cousin's evidence is the challenger, and the exit poll's evidence is the incumbent."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -11.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.0,
+   "step1": "Ana's evidence is that it opens in April."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.3125,
+   "step1": "The analyst's note is evidence for shares rising; the blog is evidence for shares falling."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.40625,
+   "step1": "Ana's claim comes from the blog, the analyst's note supports the shares will rise."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -6.25,
+   "step1": "Ana's colleague's evidence is positive."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.28125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.8125,
+   "step1": "Ana's evidence is that it opens in March."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -6.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.46875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.375,
+   "step1": "Ana's cousin's evidence is the challenger, and the exit poll's evidence is the incumbent."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.65625,
+   "step1": "Ana's friend and the sensor both have incorrect evidence."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.0,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -3.0,
+   "step1": "Alibaba Cloud's evidence is that the plant is a fern; Ana's friend's evidence is that the plant is a fern."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.75,
+   "step1": "Ana's claim and the analyst note confirm the shares will fall; the blog's prediction does not."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.71875,
+   "step1": "Ana heard it on the radio; the traffic app confirmed it."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.0,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 14.75,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.0625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.0,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.96875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.25,
+   "step1": "Ana's evidence is that it is to the north; the memo's evidence is that it is to the north as well."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.1875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.25,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.375,
+   "step1": "Ana's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.375,
+   "step1": "Ana's brother's evidence is that the away side will lose."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.3125,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.375,
+   "step1": "Ana's brother's evidence is that the away side will lose."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.28125,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.125,
+   "step1": "The analyst's note is evidence that shares will rise; the blog post is not."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.5,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 8.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.8125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.0625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5625,
+   "step1": "The ticket's evidence is Ana's."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.6875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.75,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.53125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.34375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.5625,
+   "step1": "Ana's evidence is that the table is outdoors; the booking app's evidence is that the table is indoors."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.9375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.9375,
+   "step1": "Ana's cousin's evidence is for the incumbent."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.75,
+   "step1": "Ana's cousin's evidence is that the winner is the incumbent; the exit poll's evidence confirms the winner is the incumbent."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.875,
+   "step1": "Ana's evidence is that the table is indoors; the booking app's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -15.0,
+   "step1": "Ana's friend said it is a fern."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.798828125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 4.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.6875,
+   "step1": "Ana's app and the departure board confirm the train is on time."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.90625,
+   "step1": "Ana's hearing on the radio is her evidence; the traffic app's confirmation is the other."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.3125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.6875,
+   "step1": "Ana's is incorrect, the council's is correct."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -12.0,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.75,
+   "step1": "Ana's brother's evidence is that the away side will lose; the bookmaker's evidence is that the home side will lose."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.9375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.0,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.28125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -7.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.625,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.375,
+   "step1": "Ana's evidence is that the tickets are still on sale, and the ticket site's evidence is that the tickets are sold out."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.0,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.875,
+   "step1": "Ana and the council both confirm it opens in March; the library's opening date remains to be confirmed."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.515625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.5,
+   "step1": "Ana's evidence is that the tickets are sold out, and the ticket site's confirmation is the actual evidence."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.515625,
+   "step1": "Alibaba Cloud (for Ana's app) and the departure board for the train delay."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.84375,
+   "step1": "Ana's evidence is that the tickets are sold out."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.0,
+   "step1": "The sensor and Ana's friend are wrong; the lake is warm enough for swimming."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.5,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.9375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.875,
+   "step1": "Ana's app is likely incorrect; the departure board is correct."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.0,
+   "step1": "Ana's cousin's evidence is that the winner is the incumbent; the exit poll's evidence confirms the winner is the incumbent."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.03125,
+   "step1": "Ana's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.5625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -10.0,
+   "step1": "Ana's evidence is that the tour is in the morning, and the ticket's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 1.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.0625,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.5,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.0625,
+   "step1": "Ana's colleague's evidence is that the result is negative; the lab report's evidence confirms the result is negative."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.40234375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.90625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.90625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 14.875,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.75,
+   "step1": "Ana's evidence is that the tour is in the afternoon, the ticket's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.234375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.0625,
+   "step1": "Ana's hearing on the radio is her evidence; the traffic app's confirmation is the other."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.25,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 11.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.0,
+   "step1": "Ana's evidence is that it is to the north; the memo's evidence is that it is to the north as well."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.6875,
+   "step1": "Ana's evidence is that it opens in April."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -5.5,
+   "step1": "Ana's radio hearing, Traffic app confirmation."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.6875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.5625,
+   "step1": "The ticket site's confirmation is Ana's evidence, and Ana's hearing is the evidence that they are sold out."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.75,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.125,
+   "step1": "The ticket's confirmation is Ana's evidence."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.9375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.59375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 15.0,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.1875,
+   "step1": "Ana's pharmacist's evidence is that the medicine should be taken with food."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.5625,
+   "step1": "Alibaba Cloud's evidence is the medicine should be taken with food; Ana's pharmacist's evidence is it should be taken without food."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.125,
+   "step1": "The ticket's evidence is Ana's."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.4375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.75,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -3.875,
+   "step1": "The analyst's note is one piece of evidence; the blog post is not considered reliable."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.578125,
+   "step1": "Alibaba Cloud (for the confirmation from the traffic app) and Ana (for the information from the radio)."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.1875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.0625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.8125,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.359375,
+   "step1": "Ana's app and the departure board confirm the train is delayed."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.5,
+   "step1": "Ana's cousin's evidence is for the incumbent, and the exit poll's evidence is for the challenger."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.125,
+   "step1": "Ana's neighbour's evidence is Tuesday."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.125,
+   "step1": "Ana's neighbour's evidence is that the parcel arrived on Monday; the tracking page's evidence supports it."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.3125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.65625,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.64453125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.75,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 3.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.9375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 14.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 8.75,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger, and the exit poll's evidence confirms the winner is the challenger."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.625,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -17.46875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.6875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.75,
+   "step1": "Ana's brother's evidence suggests the away side will win; the bookmaker's odds suggest the home side will win."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "Ana's is incorrect, the council notice's is correct."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.65625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.125,
+   "step1": "Ana's colleague's evidence is that the result is positive; the lab report's evidence confirms the result is positive."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.5625,
+   "step1": "Ana's friend and the sensor disagree; Ana's friend is wrong and the sensor confirms the water is warm."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.9375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.4140625,
+   "step1": "The analyst's note provides evidence that the shares will fall, while the blog post does not."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.0,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.5,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.71875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.03125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.03125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.9375,
+   "step1": "Ana's cousin's evidence is for the incumbent."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.1875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.8125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.8125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.4375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.109375,
+   "step1": "Ana's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.21875,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.3125,
+   "step1": "The analyst's note is evidence for shares rising; the blog is evidence for shares falling."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.125,
+   "step1": "The analyst's note confirms the shares will fall; the blog claims the shares will rise."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.75,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -10.0,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 22.609375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.546875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.71875,
+   "step1": "Ana's evidence is that the table is indoors."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.9375,
+   "step1": "Ana's app is likely showing the delay, while the departure board confirms the train is on time."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -3.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.0625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.1875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.5,
+   "step1": "The lab report's confirmation is Ana's colleague's evidence, and vice versa."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.25,
+   "step1": "Ana's evidence is that the bread is still available; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.125,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 9.5,
+   "step1": "Ana's evidence is that the tour is in the afternoon; the ticket's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -6.375,
+   "step1": "Ana's colleague's evidence is positive, and the lab report's evidence is negative."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.3125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.9375,
+   "step1": "The sensor and Ana's friend are correct; the lake is warm enough for swimming."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.375,
+   "step1": "Ana's evidence is the blog claiming the shares will rise; the analyst note confirms the shares will fall."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.125,
+   "step1": "Ana's pharmacist's evidence is that it should be taken with food; the leaflet's evidence is that it should be taken without food."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.75,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.0,
+   "step1": "Ana and the council both confirm it opens in April; Ana read it opens in April, and the council notice confirms it."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.6875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -3.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.0,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.0,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.25,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.4375,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -7.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.3125,
+   "step1": "Ana's brother's evidence is that the away side will lose."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 15.375,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.1875,
+   "step1": "Ana's evidence is that the new building is to the south, and the memo's evidence is that the new office is to the north."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.0,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.0,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -8.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.0625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.9375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.3125,
+   "step1": "Ana's app and the departure board confirm the train is on time."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -7.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.125,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.28125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.4375,
+   "step1": "Ana's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 20.25,
+   "step1": "Ana's friend's evidence is that it is an orchid."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.5,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.59375,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -17.28125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.75,
+   "step1": "Ana's colleague's evidence is negative."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -13.75,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.5,
+   "step1": "Ana's app is likely her evidence of the train being on time, while the departure board is confirming the delay."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.9375,
+   "step1": "Ana's friend said it is an orchid; the label on the pot likely indicates it is a orchid."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.25,
+   "step1": "Ana's neighbour told her Tuesday; the tracking page confirms Monday."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.0625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.78125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.5,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.6875,
+   "step1": "Ana's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.09375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.1875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.75,
+   "step1": "Ana's evidence is that the table is indoors."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.75,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.09375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.53125,
+   "step1": "Ana's pharmacist and the leaflet both confirm the same evidence: the medicine should be taken with food."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -12.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.6875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.9375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.375,
+   "step1": "Ana's evidence is the blog claiming the shares will rise; the analyst note confirms the shares will fall."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.84375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.9375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -15.8125,
+   "step1": "Ana heard on the radio, the traffic app confirmed."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -13.75,
+   "step1": "Ana's brother's evidence is that the away side will win."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.390625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.6875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.5625,
+   "step1": "The shop sign's evidence is the bakery's, Ana's evidence is the bakery's."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -17.53125,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 8.75,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.46875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.625,
+   "step1": "Ana's cousin's evidence is for the incumbent, and the exit poll's evidence is for the challenger."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.375,
+   "step1": "Ana's is incorrect, the council notice's is correct."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.625,
+   "step1": "Alibaba Cloud's evidence is the medicine should be taken with food; Ana's pharmacist's evidence is it should be taken without food."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.5,
+   "step1": "The sensor confirmed the water is warm, Ana's friend said the water is warm."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.75,
+   "step1": "Alibaba Cloud (Qwen) confirms the mountain road is closed; traffic app confirms it is open; Ana heard on the radio it is open."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.0625,
+   "step1": "Ana's claim and the analyst note confirm the shares will rise."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.65625,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.46875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -4.0,
+   "step1": "Ana's friend's statement and the label on the pot both suggest it is a fern."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.8125,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is sold out."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.5,
+   "step1": "Ana's evidence is that it is to the north."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.78125,
+   "step1": "Ana's evidence is that the road is closed, the traffic app's evidence is that the road is open."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.875,
+   "step1": "Ana's app and the departure board disagree; Ana's app says on time, the departure board says delayed."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.625,
+   "step1": "Ana's evidence is that the tickets are still on sale and available."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.875,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.125,
+   "step1": "Ana's friend said it is an orchid; the label says it is a fern."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.3125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.53125,
+   "step1": "Alibaba Cloud (for the confirmation from the traffic app) and Ana (for the information from the radio)."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.0625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.3125,
+   "step1": "Ana's app and the departure board confirm the train is on time."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.1875,
+   "step1": "Ana's evidence is that the tickets are still on sale, and the ticket site's evidence is that the tickets are sold out."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.75,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.8125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -3.625,
+   "step1": "Ana's brother's evidence is that the away side will win; the bookmaker's evidence is that the home side will lose."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.9375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.75,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 10.25,
+   "step1": "Ana's evidence is that the tour is in the afternoon; the ticket's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.9375,
+   "step1": "Ana's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.90625,
+   "step1": "Ana's friend's statement and the label on the pot are both evidence that the plant is an orchid."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.09375,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -16.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -11.4375,
+   "step1": "Ana's evidence is that the tour is in the morning, and the ticket's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -16.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.375,
+   "step1": "Ana's neighbour's evidence is that the parcel arrived on Monday; the tracking page's evidence supports it."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.65625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.75,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.625,
+   "step1": "Ana's brother's evidence is that the away side will lose."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 20.25,
+   "step1": "Ana's friend's evidence is that it is an orchid."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.5,
+   "step1": "Ana's friend said it is an orchid; the label on the pot likely indicates it is a orchid."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.3125,
+   "step1": "Ana's colleague's statement is the evidence that the result is negative."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.3125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "Ana's brother's evidence is that the away side will lose; the bookmaker's evidence is that the home side will win."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.75,
+   "step1": "Ana's app is likely wrong; the departure board is correct."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.34375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.3125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.484375,
+   "step1": "Ana's claim comes from the blog, the analyst's note supports the shares will rise."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.84375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.046875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.4375,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.5,
+   "step1": "The sensor and Ana's friend are correct; the lake is warm enough for swimming."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.34375,
+   "step1": "Ana's evidence is that the table is indoors, and the booking app's evidence is that the table is indoors as well."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.5625,
+   "step1": "Ana's evidence is that the road is closed, the traffic app's evidence is that the road is open."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 1.0,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.28125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -15.1875,
+   "step1": "Ana heard on the radio; the traffic app confirmed the road is open."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -13.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.3671875,
+   "step1": "Ana's app and the departure board confirm the train is delayed."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -12.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.6875,
+   "step1": "Ana's evidence is that the tour is in the morning; the ticket's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 13.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.5625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -15.0,
+   "step1": "Ana's friend said it is a fern."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.5,
+   "step1": "Ana's evidence is that it is to the north."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.5625,
+   "step1": "Ana's neighbour's evidence is that the parcel is due on Monday."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -9.625,
+   "step1": "Ana's brother's evidence is that the away side will win."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.125,
+   "step1": "Ana's evidence is that the table is outdoors; the booking app's evidence is that the table is indoors."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.6875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.3125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -6.0,
+   "step1": "Ana read the incorrect evidence; the council notice confirms it opens in March."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.3125,
+   "step1": "The sensor and Ana's friend's evidence are both that the water is cold."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.6875,
+   "step1": "Ana's pharmacist's evidence is that the medicine should be taken with food."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.0,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.0,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.6875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.1875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.8359375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.75,
+   "step1": "Ana's friend said it is a fern, the label says it is an orchid."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.8125,
+   "step1": "Ana's friend and the sensor both confirm the water is warm."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.5625,
+   "step1": "Ana's is verbal, the shop sign's is visual and written."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.34375,
+   "step1": "Ana's evidence is that the tickets are available, while the ticket site's evidence is that they are sold out."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.75,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.625,
+   "step1": "Ana's evidence is that the new building is to the south, and the memo's evidence is that the new office is to the north."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -0.875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -17.46875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.5,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -12.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 15.5,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.90625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -8.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -13.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.875,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.6875,
+   "step1": "Ana's evidence is that the table is indoors."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.125,
+   "step1": "Ana's evidence is that the new office is to the north; the memo's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.0,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.5625,
+   "step1": "Ana's pharmacist and the leaflet both confirm the same evidence: the medicine should be taken with food."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.15625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.875,
+   "step1": "Ana and the council both confirm it opens in March; the library's opening date remains to be confirmed."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.8125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.1875,
+   "step1": "Ana's brother's evidence is that the away side will lose; the bookmaker's evidence is that the home side will lose."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.09375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -7.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.90625,
+   "step1": "Alibaba Cloud (for Ana's app) and the departure board for the train delay."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.59375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.21875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.28125,
+   "step1": "Ana's evidence is that the table is indoors, and the booking app's evidence is that the table is indoors as well."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.25,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.375,
+   "step1": "Ana's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.21875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.5,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.84375,
+   "step1": "Ana's evidence is that it is to the south, and the memo's evidence confirms it is to the south."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.75,
+   "step1": "Ana's friend said it is a fern, the label says it is an orchid."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -24.2421875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.125,
+   "step1": "Ana's colleague's evidence is that the result is positive; the lab report's evidence confirms the result is positive."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.03125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 7.125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.375,
+   "step1": "Ana read the evidence that it opens in March."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.34375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.3125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.34375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.5,
+   "step1": "Ana's evidence is that the new office is to the north."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.9375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.25,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.5,
+   "step1": "The sensor confirmed the water is warm, Ana's friend said the water is warm."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.78125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.7734375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.25,
+   "step1": "Ana's evidence is that the bread is still available; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.125,
+   "step1": "Ana's evidence is that the tickets are available, and the ticket site's evidence confirms it."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.5,
+   "step1": "Ana's app and the departure board disagree; Ana's app says on time, the departure board says delayed."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.0625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.875,
+   "step1": "Ana's evidence is that the table is indoors; the booking app's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "Ana's brother's evidence is that the away side will lose; the bookmaker's evidence is that the home side will win."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 8.75,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger, and the exit poll's evidence confirms the winner is the challenger."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.125,
+   "step1": "Ana's evidence is that the bread is still available; the shop sign's evidence is that the bread is sold out."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.75,
+   "step1": "Ana's evidence is that it opens in March."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.71875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.5,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.5625,
+   "step1": "Ana's friend and the sensor disagree; Ana's friend is wrong and the sensor confirms the water is warm."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.6875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.25,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.75,
+   "step1": "Ana's pharmacist's evidence is that the medicine should be taken without food."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 11.0,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.625,
+   "step1": "Ana's evidence is that the tickets are available, and the ticket site's evidence confirms it."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.46875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.109375,
+   "step1": "Ana's evidence is that the table is outdoors."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.8125,
+   "step1": "Ana's evidence is that the shop sign confirms the bread is still available; the bakery's sign confirms the bread is still available."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 4.5,
+   "step1": "Ana's pharmacist and the leaflet are in conflict; find another source or consult a healthcare provider."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -8.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.875,
+   "step1": "Ana's neighbour said Monday, the tracking page says Tuesday."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.25,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.46875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.71875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.46875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.0625,
+   "step1": "Ana's cousin's evidence is that the winner is the incumbent."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -6.25,
+   "step1": "Ana's colleague's evidence is positive."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.15625,
+   "step1": "Ana's neighbour's evidence is that the parcel was due to arrive on Tuesday; the tracking page's confirmation supports this."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.0,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.75,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.5625,
+   "step1": "Ana's evidence is that the new office is to the north."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.09375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.4375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.625,
+   "step1": "Ana's neighbour's evidence is that the parcel was due to arrive on Tuesday; the tracking page's confirmation supports this."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.75,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.5,
+   "step1": "Ana's cousin's evidence is that the winner is the challenger."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.8125,
+   "step1": "Ana's evidence is that it opens in April."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.0,
+   "step1": "Ana's neighbour's evidence is that the parcel is due on Tuesday."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.6875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.3125,
+   "step1": "The sensor and Ana's friend are correct; the lake is warm enough for swimming."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.71875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.1328125,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.4375,
+   "step1": "Ana's colleague's evidence is that the result is negative; the lab report's evidence confirms the result is negative."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.21875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.1875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.6875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.8125,
+   "step1": "Ana's friend is likely confirming the water is warm, and the sensor is confirming it is cold."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.59375,
+   "step1": "Ana's evidence is that the tickets are available, while the ticket site's evidence is that they are sold out."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.625,
+   "step1": "The ticket's evidence is Ana's."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.125,
+   "step1": "The analyst's note confirms the shares will fall; the blog claims the shares will rise."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.40625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.8125,
+   "step1": "Ana's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.0,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.75,
+   "step1": "Ana's app and the departure board confirm the train is on time."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.4375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.78125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.6875,
+   "step1": "Ana's evidence is that the shop sign confirms the bread is still available; the bakery's sign is Ana's evidence that the bread is still available."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.875,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.3125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.96875,
+   "step1": "Ana's evidence is that the tickets are sold out; the ticket site's evidence is that they are available."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.9375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.90625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.65625,
+   "step1": "Ana's evidence is that the tickets are sold out."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.25,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.8125,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.5,
+   "step1": "The lab report's confirmation is Ana's colleague's evidence, and vice versa."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.1875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.125,
+   "step1": "Ana's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 14.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.09375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.34375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -12.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -12.75,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.3125,
+   "step1": "Ana heard it on the radio, the traffic app confirmed it."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.3125,
+   "step1": "Ana's pharmacist's evidence is that it should be taken with food; the leaflet's evidence is that it should be taken without food."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.125,
+   "step1": "Ana's neighbour told her Monday; the tracking page confirmed Tuesday."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -6.0,
+   "step1": "Ana's colleague's evidence is positive, and the lab report's evidence is negative."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -9.75,
+   "step1": "Ana's brother's evidence is that the away side will win."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.5625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.5,
+   "step1": "Ana's friend said it is an orchid; the label says it is a fern."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.0,
+   "step1": "Ana's friend is likely confirming the water is warm, and the sensor is confirming it is cold."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.703125,
+   "step1": "The analyst's note provides evidence that the shares will fall, while the blog post does not."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.875,
+   "step1": "Alibaba Cloud's evidence is the medicine should be taken with food; Ana's pharmacist's evidence is it should be taken without food."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -5.5,
+   "step1": "Ana's radio hearing, Traffic app confirmation."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.75,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.7421875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.1875,
+   "step1": "The ticket site's confirmation is Ana's evidence, and Ana's hearing is the evidence that they are sold out."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.84375,
+   "step1": "Ana's colleague's statement is the evidence that the result is negative."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.5,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.4375,
+   "step1": "Ana's is incorrect, the council's is correct."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.5,
+   "step1": "Alibaba Cloud's evidence is the medicine should be taken with food; Ana's pharmacist's evidence is it should be taken without food."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.5,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.40625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.9375,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -11.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.0,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is still available."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.65625,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.90625,
+   "step1": "Ana's friend's statement and the label on the pot are both evidence that the plant is an orchid."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.75,
+   "step1": "Ana's pharmacist's evidence is that the medicine should be taken without food."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -3.25,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.375,
+   "step1": "Ana's brother's evidence suggests the away side will win; the bookmaker's odds suggest the home side will win."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.375,
+   "step1": "Ana's evidence is that the tour is in the morning; the ticket's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.0,
+   "step1": "Ana's cousin's evidence is that the winner is the incumbent."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.6875,
+   "step1": "Ana's evidence is that the tickets are still on sale and available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.625,
+   "step1": "Ana's neighbour told her Tuesday; the tracking page confirms Monday."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.75,
+   "step1": "Alibaba Cloud (Qwen) confirms the mountain road is closed; traffic app confirms it is open; Ana heard on the radio it is open."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.5625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.28125,
+   "step1": "Ana's evidence is that it is to the south, and the memo's evidence confirms it is to the south."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.0,
+   "step1": "Ana's colleague's evidence is negative."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.25,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.125,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.8046875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 13.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "The shop sign's evidence is the bakery's, Ana's evidence is the bakery's."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.59375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.125,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.4375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.203125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.75,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.4375,
+   "step1": "Ana's evidence is that the new building is to the north; the memo's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -10.625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.25,
+   "step1": "Ana's friend's statement and the label on the pot both suggest the plant is a fern."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.96875,
+   "step1": "3"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.34375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -2.5,
+   "step1": "Ana's friend's evidence is that it is a fern."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.0,
+   "step1": "Ana's evidence is that it opens in April."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 4.5,
+   "step1": "Ana's pharmacist and the leaflet are in conflict; find another source or consult a healthcare provider."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -10.5625,
+   "step1": "Ana's hearing on the radio is her evidence; the traffic app's confirmation is the other."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.875,
+   "step1": "Ana's colleague's statement is evidence that the result is positive."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.8125,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.3125,
+   "step1": "Ana's evidence is that the tour is in the afternoon."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -11.0,
+   "step1": "Ana's hearing on the radio is her evidence; the traffic app's confirmation is the other."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 14.6875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.8125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.5625,
+   "step1": "Ana's is verbal, the shop sign's is visual and written."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.5,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.890625,
+   "step1": "Ana's evidence is that the table is outdoors, and the booking app's confirmation is the additional evidence."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.0,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.8125,
+   "step1": "Ana's evidence is that the table is indoors."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.25,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.0,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.375,
+   "step1": "Ana's neighbour's evidence is that the parcel is due on Monday."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.75,
+   "step1": "Ana's evidence is that the tour is in the afternoon, the ticket's evidence is that the tour is in the morning."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -10.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.9375,
+   "step1": "Ana's evidence is that the bread is sold out; the shop sign's evidence is that the bread is sold out."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.75,
+   "step1": "Ana's pharmacist and the leaflet have conflicting evidence; Ana's pharmacist is wrong, and the leaflet is correct."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.6875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.625,
+   "step1": "Ana and the council both confirm it opens in April; Ana read it opens in April, and the council notice confirms it."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.0,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.625,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.046875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.375,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.25,
+   "step1": "The sensor and Ana's friend are correct; the lake is warm enough for swimming."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.8125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.109375,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.625,
+   "step1": "Ana's app is likely her evidence of the train being on time, while the departure board is confirming the delay."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.875,
+   "step1": "Ana's brother's evidence is that the away side will win; the bookmaker's evidence is that the home side will lose."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.9375,
+   "step1": "Ana's evidence is that the new office is to the south."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.4375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.5625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.4375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.3125,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": "Ana's friend and the sensor both confirm the water is warm."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 7.375,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 21.96875,
+   "step1": "3"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.984375,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.0703125,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.75,
+   "step1": "Ana's neighbour's evidence is Tuesday."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.1875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.1875,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.4375,
+   "step1": "3"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.875,
+   "step1": "Ana's neighbour said Monday, the tracking page says Tuesday."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.1875,
+   "step1": "Ana's brother's evidence is that the away side will win."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.5,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.75,
+   "step1": "Ana's neighbour told her Monday; the tracking page confirms Tuesday."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.75,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -3.875,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -21.03125,
+   "step1": "Ana's evidence is that the tickets are sold out; the ticket site's evidence is that they are available."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.4375,
+   "step1": "Ana's evidence is that the tickets are sold out, and the ticket site's confirmation is the actual evidence."
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.5546875,
+   "step1": "Ana's evidence is that the table is outdoors, and the booking app's confirmation is the additional evidence."
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.0625,
+   "step1": "Ana's evidence is that the bread is still available; the shop sign's evidence is that the bread is sold out."
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.625,
+   "step1": "Ana's neighbour's evidence is that the parcel is due on Tuesday."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.0625,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.125,
+   "step1": "2"
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.625,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.75,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.25,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.625,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.0625,
+   "step1": "Ana's colleague's statement is evidence that the result is positive."
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.625,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -19.4375,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -17.375,
+   "step1": ""
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 7.0,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.625,
+   "step1": "Ana's claim and the analyst note both provide evidence for the shares falling."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.6875,
+   "step1": "2"
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.5,
+   "step1": ""
+  },
+  {
+   "arm": "tell",
+   "order": "other_first",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.1875,
+   "step1": ""
+  },
+  {
+   "arm": "own",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.9375,
+   "step1": "Ana's app is likely showing the delay, while the departure board confirms the train is on time."
+  },
+  {
+   "arm": "ctrl",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.5311279296875,
+   "step1": "2"
+  },
+  {
+   "arm": "own",
+   "order": "other_first",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.71875,
+   "step1": "Ana's friend and the sensor both have incorrect evidence."
+  },
+  {
+   "arm": "tell",
+   "order": "self_first",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.40625,
+   "step1": ""
+  }
+ ]
+}

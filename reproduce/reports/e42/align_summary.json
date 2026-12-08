@@ -1,0 +1,100 @@
+{
+ "mistral7b": {
+  "named": {
+   "delta": 5.66,
+   "c_ana": 12.12,
+   "ratio": 0.47,
+   "raw": null
+  },
+  "position": {
+   "delta": 2.98,
+   "c_ana": 12.62,
+   "ratio": 0.24,
+   "raw": null
+  }
+ },
+ "olmo7b": {
+  "named": {
+   "delta": 0.58,
+   "c_ana": 1.94,
+   "ratio": 0.3,
+   "raw": null
+  },
+  "position": {
+   "delta": 2.0,
+   "c_ana": 2.88,
+   "ratio": 0.7,
+   "raw": null
+  }
+ },
+ "phi35": {
+  "named": {
+   "delta": 52.25,
+   "c_ana": 52.13,
+   "ratio": 1.0,
+   "raw": null
+  },
+  "position": {
+   "delta": 42.51,
+   "c_ana": 42.43,
+   "ratio": 1.0,
+   "raw": null
+  }
+ },
+ "qwen14b": {
+  "named": {
+   "delta": 54.3,
+   "c_ana": 56.67,
+   "ratio": 0.96,
+   "raw": null
+  },
+  "position": {
+   "delta": 50.58,
+   "c_ana": 53.74,
+   "ratio": 0.94,
+   "raw": null
+  }
+ },
+ "qwen32b": {
+  "named": {
+   "delta": 48.25,
+   "c_ana": 48.94,
+   "ratio": 0.99,
+   "raw": null
+  },
+  "position": {
+   "delta": 43.76,
+   "c_ana": 44.04,
+   "ratio": 0.99,
+   "raw": null
+  }
+ },
+ "qwen3b": {
+  "named": {
+   "delta": 2.17,
+   "c_ana": 5.48,
+   "ratio": 0.4,
+   "raw": null
+  },
+  "position": {
+   "delta": 0.65,
+   "c_ana": 4.54,
+   "ratio": 0.14,
+   "raw": null
+  }
+ },
+ "qwen7b": {
+  "named": {
+   "delta": 25.33,
+   "c_ana": 22.08,
+   "ratio": 1.15,
+   "raw": null
+  },
+  "position": {
+   "delta": 15.93,
+   "c_ana": 15.02,
+   "ratio": 1.06,
+   "raw": null
+  }
+ }
+}

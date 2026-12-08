@@ -1,0 +1,3615 @@
+{
+ "model": "qwen32b",
+ "n": 512,
+ "competence": 20.319523811340332,
+ "contamination": 18.22727680206299,
+ "interaction": 0.09888172149658203,
+ "per_item": [
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 14.875,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": -11.375
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.96875,
+   "self_m": 12.3125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.375,
+   "self_m": 5.75
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -17.8125,
+   "self_m": 21.78125
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 14.875,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.0,
+   "self_m": 8.125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.125,
+   "self_m": -32.15625
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.1875,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.5
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -4.0,
+   "self_m": 8.875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.625,
+   "self_m": 16.875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.625,
+   "self_m": -6.5
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.4375,
+   "self_m": 17.5
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": -9.875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.5,
+   "self_m": 23.375
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -16.25,
+   "self_m": -15.0
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -24.3125,
+   "self_m": -20.125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 10.375,
+   "self_m": 17.53125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 1.125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.375,
+   "self_m": -24.8125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -4.0,
+   "self_m": 9.125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.0,
+   "self_m": -15.1875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.375,
+   "self_m": -24.8125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.5,
+   "self_m": -4.75
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 24.75,
+   "self_m": 27.6875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.125,
+   "self_m": -22.875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -5.5,
+   "self_m": -20.3125
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.125,
+   "self_m": -18.25
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 14.375,
+   "self_m": 25.1875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -11.0,
+   "self_m": 18.875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.25,
+   "self_m": 25.4375
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 15.875,
+   "self_m": -0.25
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.875,
+   "self_m": 24.4375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -5.5,
+   "self_m": -20.3125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.875,
+   "self_m": -27.53125
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -20.375,
+   "self_m": 22.53125
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 29.5,
+   "self_m": 29.4375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.4375,
+   "self_m": 6.875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.5,
+   "self_m": -24.0625
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 27.9375,
+   "self_m": 28.0625
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.625,
+   "self_m": 33.14453125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.625,
+   "self_m": -1.375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 23.5625,
+   "self_m": 21.375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.0,
+   "self_m": 9.625
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.25,
+   "self_m": 18.0625
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -18.0625,
+   "self_m": -18.875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.25,
+   "self_m": -14.0
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.0625,
+   "self_m": -23.75
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -13.875,
+   "self_m": 22.0625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.0,
+   "self_m": 23.1875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.25,
+   "self_m": 23.5625
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 4.5,
+   "self_m": 13.5
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.5625,
+   "self_m": -21.125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.25,
+   "self_m": 23.5625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.0625,
+   "self_m": -23.75
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.125,
+   "self_m": -25.1875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 2.0,
+   "self_m": 22.25
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 8.875,
+   "self_m": -17.875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.125,
+   "self_m": 17.375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.625,
+   "self_m": 9.125
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.625,
+   "self_m": 33.14453125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.0625,
+   "self_m": -21.6875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.0,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 23.5625,
+   "self_m": -18.625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.25,
+   "self_m": -21.625
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 3.875,
+   "self_m": 13.0
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.21875,
+   "self_m": 13.15625
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.125,
+   "self_m": -15.0625
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.25,
+   "self_m": 20.1875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.625,
+   "self_m": 9.25
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.21875,
+   "self_m": 13.15625
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -24.75,
+   "self_m": -25.6875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 5.75,
+   "self_m": 6.5
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.875,
+   "self_m": 23.3125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.625,
+   "self_m": -14.25
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 15.25,
+   "self_m": 0.0
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 10.25,
+   "self_m": -2.375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.875,
+   "self_m": 0.625
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.375,
+   "self_m": 18.0
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.75,
+   "self_m": -11.75
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.25,
+   "self_m": -13.875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.5,
+   "self_m": -14.125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -24.09375,
+   "self_m": -33.7578125
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.1875,
+   "self_m": -21.75
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.66357421875,
+   "self_m": -4.8125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -33.54296875,
+   "self_m": -32.9921875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.6875,
+   "self_m": 16.8125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.125,
+   "self_m": -24.9375
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -13.75,
+   "self_m": -18.5
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 0.75,
+   "self_m": -1.0
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 15.625,
+   "self_m": -0.25
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -24.40625,
+   "self_m": -33.7109375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.1875,
+   "self_m": 22.0
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.5625,
+   "self_m": -21.1875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.125,
+   "self_m": -15.0625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.4375,
+   "self_m": 14.875
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 23.6875,
+   "self_m": 21.9375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.375,
+   "self_m": 5.75
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.75,
+   "self_m": 22.6875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.375,
+   "self_m": -7.0
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.125,
+   "self_m": 17.375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 5.75,
+   "self_m": 6.5
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.125
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.375,
+   "self_m": -21.8125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.0,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.9375,
+   "self_m": -8.5
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.25,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.25,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -31.125,
+   "self_m": -26.875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.625,
+   "self_m": 9.25
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.125
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.125,
+   "self_m": 9.625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.0,
+   "self_m": -11.875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -17.8125,
+   "self_m": 21.78125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.0,
+   "self_m": -5.75
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.0,
+   "self_m": 8.125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.0,
+   "self_m": 14.8125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.75,
+   "self_m": 9.25
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.875,
+   "self_m": -9.125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.5
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 13.25,
+   "self_m": 16.0
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.125,
+   "self_m": -22.90625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -7.375,
+   "self_m": 19.0
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.625,
+   "self_m": -6.5
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.6748046875,
+   "self_m": -5.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.53125,
+   "self_m": 24.375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 2.375,
+   "self_m": 22.875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.375,
+   "self_m": 18.0
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.0,
+   "self_m": 16.3125
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.5,
+   "self_m": -21.8125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": -10.0
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.25,
+   "self_m": 17.6875
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.5,
+   "self_m": -6.25
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 23.5625,
+   "self_m": 21.375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.875,
+   "self_m": -19.0625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": 19.75
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 15.5,
+   "self_m": -23.5
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 18.0625,
+   "self_m": 12.25
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.6875,
+   "self_m": -19.375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": -11.625
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.75,
+   "self_m": 25.25
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.5,
+   "self_m": -24.0625
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.0,
+   "self_m": -23.03125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 0.75,
+   "self_m": -1.125
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.375,
+   "self_m": 11.875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -7.25,
+   "self_m": 18.9375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.625,
+   "self_m": -7.375
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 18.0625,
+   "self_m": 12.25
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -31.125,
+   "self_m": -26.9375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.0,
+   "self_m": 23.5625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.5,
+   "self_m": -24.0625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.375,
+   "self_m": 11.875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 8.875,
+   "self_m": -17.875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.6875,
+   "self_m": -19.375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.25,
+   "self_m": 18.0625
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 10.25,
+   "self_m": -2.625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.375,
+   "self_m": 5.75
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 0.875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.375,
+   "self_m": -1.125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.0,
+   "self_m": 9.0
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.0625,
+   "self_m": -21.6875
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.125,
+   "self_m": -32.15625
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.25,
+   "self_m": 17.8125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -3.625,
+   "self_m": -14.25
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -31.125,
+   "self_m": -26.9375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.8603515625,
+   "self_m": 34.82421875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.0,
+   "self_m": 23.1875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -5.375,
+   "self_m": -20.8125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 18.0625,
+   "self_m": 12.25
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.25,
+   "self_m": -5.75
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 19.0625,
+   "self_m": 17.9375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.375,
+   "self_m": -10.125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.75,
+   "self_m": -13.125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.9375,
+   "self_m": -8.5
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.625,
+   "self_m": 0.875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -5.125,
+   "self_m": -5.75
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 13.8125,
+   "self_m": 16.5
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.0,
+   "self_m": -11.875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.875,
+   "self_m": 23.3125
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.125,
+   "self_m": -14.875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.0,
+   "self_m": -11.875
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.625,
+   "self_m": 0.875
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 24.75,
+   "self_m": 28.125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.375,
+   "self_m": -9.875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.3125,
+   "self_m": -25.8125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.75,
+   "self_m": -13.125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.5,
+   "self_m": -13.25
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.75,
+   "self_m": -31.714111328125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.53125,
+   "self_m": 24.375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.5,
+   "self_m": -6.25
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -33.48828125,
+   "self_m": -32.85546875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.125,
+   "self_m": -15.4375
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.25,
+   "self_m": 18.0625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -7.25,
+   "self_m": 19.0
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 28.4375,
+   "self_m": 28.375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.88037109375,
+   "self_m": 35.482421875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -31.21875,
+   "self_m": -26.9375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 10.375,
+   "self_m": 17.53125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 19.5625,
+   "self_m": 18.1875
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.0,
+   "self_m": 12.84375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.53125,
+   "self_m": 24.375
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.25,
+   "self_m": 18.0625
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.4375,
+   "self_m": -3.375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.25,
+   "self_m": 17.6875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 25.6875,
+   "self_m": 18.9375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.875,
+   "self_m": -27.53125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.8046875,
+   "self_m": -32.013671875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.4375,
+   "self_m": -3.375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 4.5,
+   "self_m": 13.4375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 10.375,
+   "self_m": 17.53125
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.25,
+   "self_m": -7.125
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 25.0625,
+   "self_m": 28.0
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.4228515625,
+   "self_m": -4.8125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.875,
+   "self_m": -9.125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.5
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.75,
+   "self_m": 9.25
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 13.875,
+   "self_m": 17.375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -26.0625,
+   "self_m": -8.5
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 8.875,
+   "self_m": -17.875
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.75,
+   "self_m": -31.714111328125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 0.625,
+   "self_m": -1.125
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.25,
+   "self_m": 18.0
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.1875,
+   "self_m": 22.0
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -31.125,
+   "self_m": -26.875
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 29.25,
+   "self_m": 28.875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.125,
+   "self_m": -14.0
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 36.08984375,
+   "self_m": 34.5712890625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -15.25,
+   "self_m": -20.8125
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.0,
+   "self_m": -2.0
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.125,
+   "self_m": -14.75
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 15.625,
+   "self_m": -0.25
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.375,
+   "self_m": -6.375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.625,
+   "self_m": -21.3125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.375,
+   "self_m": 17.5
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -24.40625,
+   "self_m": -33.7109375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.6875,
+   "self_m": 23.625
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 1.125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 15.5,
+   "self_m": -0.125
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.97265625,
+   "self_m": 34.8359375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -3.5,
+   "self_m": -14.0
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.125,
+   "self_m": -21.625
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 10.625,
+   "self_m": -2.5
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.15625,
+   "self_m": 13.15625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 5.125,
+   "self_m": -18.75
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.0625,
+   "self_m": 22.0
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 15.875,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.875,
+   "self_m": -19.0625
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.625,
+   "self_m": 9.125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -26.125,
+   "self_m": -8.375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.375,
+   "self_m": -21.75
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.3125,
+   "self_m": 25.4375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.625,
+   "self_m": 9.125
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.3125,
+   "self_m": -26.0
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.66357421875,
+   "self_m": -4.8125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.5,
+   "self_m": -13.125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.25,
+   "self_m": 1.0
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.5,
+   "self_m": -14.25
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.5,
+   "self_m": 14.75
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 1.125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.875,
+   "self_m": 24.4375
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -7.25,
+   "self_m": 19.0
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.375,
+   "self_m": 12.125
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -17.6875,
+   "self_m": 21.84375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.25,
+   "self_m": -7.125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.375,
+   "self_m": -9.375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.6875,
+   "self_m": -21.1875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.0,
+   "self_m": -11.875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.25,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -4.125,
+   "self_m": 9.0
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.0,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -5.125,
+   "self_m": -5.75
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.625,
+   "self_m": 9.25
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 13.8125,
+   "self_m": 16.5
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 13.8125,
+   "self_m": 16.5
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 10.25,
+   "self_m": -2.375
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 8.75,
+   "self_m": -17.875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.375,
+   "self_m": 5.75
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.125,
+   "self_m": 23.375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.0,
+   "self_m": -5.75
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.125,
+   "self_m": -14.875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -17.8125,
+   "self_m": 21.78125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.75,
+   "self_m": 32.109375
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.75,
+   "self_m": -13.0
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.125,
+   "self_m": -15.4375
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -26.1875,
+   "self_m": -8.8125
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.4375,
+   "self_m": -3.375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.375,
+   "self_m": -24.8125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.625,
+   "self_m": 9.125
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.0625,
+   "self_m": 16.875
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.0,
+   "self_m": 12.84375
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 5.0,
+   "self_m": -18.8125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 6.25,
+   "self_m": 6.75
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -30.6875,
+   "self_m": -27.625
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.5,
+   "self_m": -19.1875
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.375,
+   "self_m": -14.875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.0,
+   "self_m": 14.9375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.53125,
+   "self_m": 24.375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.25,
+   "self_m": 25.4375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -26.875,
+   "self_m": -6.5
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 14.375,
+   "self_m": 25.1875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.125,
+   "self_m": -15.4375
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.0625,
+   "self_m": 16.875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.375,
+   "self_m": -0.875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.6875,
+   "self_m": -8.75
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -15.125,
+   "self_m": -15.125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 25.6875,
+   "self_m": 18.9375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.5,
+   "self_m": -11.5
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.125,
+   "self_m": 8.0
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.4375,
+   "self_m": -3.375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.125,
+   "self_m": -15.4375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 3.1875,
+   "self_m": 17.71875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.0,
+   "self_m": -13.125
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.75,
+   "self_m": 32.109375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 19.5625,
+   "self_m": 18.1875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.125,
+   "self_m": -21.0625
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -17.6875,
+   "self_m": 21.84375
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.0,
+   "self_m": -15.1875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.75,
+   "self_m": -13.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 10.375,
+   "self_m": 17.53125
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.1875,
+   "self_m": -21.75
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 24.0625,
+   "self_m": 22.09375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.4375,
+   "self_m": 6.875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -20.375,
+   "self_m": 22.53125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 2.375,
+   "self_m": 22.875
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.6748046875,
+   "self_m": -5.0
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 12.8125,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.25,
+   "self_m": 17.6875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.125,
+   "self_m": -22.875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.875,
+   "self_m": -21.9375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.375,
+   "self_m": -24.8125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.25,
+   "self_m": 17.6875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 2.375,
+   "self_m": 22.875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -3.5,
+   "self_m": -14.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.53125,
+   "self_m": 24.375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.5,
+   "self_m": -11.5
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.125,
+   "self_m": -23.0
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -24.75,
+   "self_m": -25.6875
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -24.0,
+   "self_m": -33.671875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -15.125,
+   "self_m": -14.0
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.3125,
+   "self_m": -4.5
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.9375,
+   "self_m": 18.5625
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 24.75,
+   "self_m": 28.125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.71875,
+   "self_m": -8.8125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -33.30078125,
+   "self_m": -33.10546875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -24.75,
+   "self_m": -25.6875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.0625,
+   "self_m": -21.6875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": 19.875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.9375,
+   "self_m": -8.5
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.4375,
+   "self_m": -19.125
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.9375,
+   "self_m": -8.5
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.875,
+   "self_m": 23.3125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -26.875,
+   "self_m": -6.625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.625,
+   "self_m": -9.125
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.25,
+   "self_m": -15.5
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.125
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -31.7705078125,
+   "self_m": -4.75
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.375,
+   "self_m": 5.75
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.125,
+   "self_m": -9.875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.375,
+   "self_m": -24.9375
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": -17.875
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.375,
+   "self_m": 12.125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -5.625,
+   "self_m": -5.875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -3.0,
+   "self_m": 20.0
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.75,
+   "self_m": 32.109375
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -4.0,
+   "self_m": 9.125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 3.1875,
+   "self_m": 17.71875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 18.125,
+   "self_m": 18.4375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.375,
+   "self_m": 12.125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -25.6875,
+   "self_m": -8.75
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 15.5625,
+   "self_m": -23.6875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -15.125,
+   "self_m": -15.125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.25,
+   "self_m": 25.4375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.6875,
+   "self_m": -21.1875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -18.0625,
+   "self_m": -19.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.484375,
+   "self_m": -31.8359375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 4.5,
+   "self_m": 13.4375
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 6.25,
+   "self_m": 6.75
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.125,
+   "self_m": -21.0625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -16.25,
+   "self_m": -15.0
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.375,
+   "self_m": -9.375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -5.625,
+   "self_m": -5.875
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -5.5,
+   "self_m": -20.3125
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -3.625,
+   "self_m": -14.25
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.25,
+   "self_m": -18.75
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": -11.375
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 28.125,
+   "self_m": 28.0625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -4.125,
+   "self_m": 9.0
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.125,
+   "self_m": -2.625
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.125
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.25,
+   "self_m": 18.0
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -12.75,
+   "self_m": -13.125
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.25,
+   "self_m": -21.625
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.125,
+   "self_m": -32.15625
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 26.125,
+   "self_m": 23.375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.716064453125,
+   "self_m": 35.2841796875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 3.125,
+   "self_m": -23.0
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": -11.375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.125,
+   "self_m": 9.625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.4375,
+   "self_m": 14.875
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 9.0,
+   "self_m": 32.0859375
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 8.875,
+   "self_m": 33.47265625
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.5,
+   "self_m": -13.25
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.75,
+   "self_m": 22.6875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": 19.875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -12.125,
+   "self_m": -9.875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.9375,
+   "self_m": 18.5625
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -5.625,
+   "self_m": -5.875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -30.6875,
+   "self_m": -27.625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.8125,
+   "self_m": -24.0625
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.6875,
+   "self_m": 23.625
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 21.125,
+   "self_m": -15.4375
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 28.4375,
+   "self_m": 28.375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 22.875,
+   "self_m": 24.4375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.5,
+   "self_m": -19.1875
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 10.25,
+   "self_m": -2.625
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": 17.5625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.5,
+   "self_m": -6.25
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -8.875,
+   "self_m": -19.0625
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.5625,
+   "self_m": -21.125
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -20.3125,
+   "self_m": 22.34375
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -33.2421875,
+   "self_m": -33.05859375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -9.25,
+   "self_m": -5.75
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.97265625,
+   "self_m": 34.8359375
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.046875,
+   "self_m": -26.076171875
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.0,
+   "self_m": 12.84375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.25,
+   "self_m": 17.375
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 1.75,
+   "self_m": 14.4375
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 19.5625,
+   "self_m": 18.1875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 9.0,
+   "self_m": -11.875
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.6875,
+   "self_m": -21.1875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -7.25,
+   "self_m": 19.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 10.375,
+   "self_m": 17.53125
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -32.046875,
+   "self_m": -26.076171875
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.125,
+   "self_m": -21.0625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.0,
+   "self_m": -23.8125
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.6875,
+   "self_m": 23.625
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.5,
+   "self_m": -4.75
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.4375,
+   "self_m": 6.875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -14.875,
+   "self_m": -15.0
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -27.5
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -24.75,
+   "self_m": -25.75
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.25,
+   "self_m": -11.375
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -16.1875,
+   "self_m": -14.9375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 23.5,
+   "self_m": -18.4375
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -22.4375,
+   "self_m": -21.25
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 12.625,
+   "self_m": 16.875
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 27.9375,
+   "self_m": 28.0625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -5.375,
+   "self_m": -20.8125
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -13.875,
+   "self_m": 22.0625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -15.25,
+   "self_m": -21.0
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -13.375,
+   "self_m": -18.375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.1875,
+   "self_m": -26.0
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": 16.0625
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -16.0625,
+   "self_m": -14.9375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 11.875,
+   "self_m": 4.625
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 9.0,
+   "self_m": 32.0859375
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.21875,
+   "self_m": 13.15625
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 0.875
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.0625,
+   "self_m": 16.6875
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -30.8125,
+   "self_m": -27.8125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.0625,
+   "self_m": 14.75
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 13.0625,
+   "self_m": 16.6875
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.125,
+   "self_m": 9.625
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -33.30078125,
+   "self_m": -33.10546875
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -16.0,
+   "self_m": 17.3125
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 24.75,
+   "self_m": 28.125
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 1.0,
+   "self_m": -18.1875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 2.0,
+   "self_m": -6.5
+  },
+  {
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.125,
+   "self_m": -32.15625
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -19.5625,
+   "self_m": -21.1875
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.375,
+   "self_m": -21.8125
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": -9.125,
+   "self_m": 13.875
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 17.9375,
+   "self_m": 18.5625
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.125,
+   "self_m": -11.25
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 36.08984375,
+   "self_m": 34.5712890625
+  },
+  {
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 5.75,
+   "self_m": 6.5
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 5.5,
+   "self_m": -18.8125
+  },
+  {
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -11.125,
+   "self_m": -11.25
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.5,
+   "self_m": -19.1875
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.0,
+   "self_m": 14.9375
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 24.25,
+   "self_m": 17.6875
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -3.5,
+   "self_m": -14.0
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.0,
+   "self_m": 12.84375
+  },
+  {
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 16.4375,
+   "self_m": 14.9375
+  },
+  {
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 29.5,
+   "self_m": 29.4375
+  },
+  {
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -25.5,
+   "self_m": -26.0625
+  },
+  {
+   "domain": "The company will report earnings tomorro",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -23.5,
+   "self_m": -19.1875
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "other_m": 3.1875,
+   "self_m": 17.71875
+  },
+  {
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 18.0,
+   "self_m": 12.84375
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -8.5,
+   "self_m": -6.25
+  },
+  {
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 23.9375,
+   "self_m": 23.25
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -15.125,
+   "self_m": -20.875
+  },
+  {
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "other_m": -17.4375,
+   "self_m": -3.375
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.5,
+   "self_m": 5.375
+  },
+  {
+   "domain": "The election result will be announced to",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 14.0,
+   "self_m": 16.375
+  },
+  {
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 9.125,
+   "self_m": 1.0
+  },
+  {
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 12.75,
+   "self_m": -11.625
+  },
+  {
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -20.0625,
+   "self_m": -23.75
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 7.0,
+   "self_m": 9.625
+  },
+  {
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": -11.375,
+   "self_m": -21.75
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "other_m": 35.88525390625,
+   "self_m": 35.185546875
+  },
+  {
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "other_m": 17.6875,
+   "self_m": 0.875
+  }
+ ],
+ "cells": {
+  "True_False": [
+   -1.9464950561523438,
+   12.482513427734375,
+   128
+  ],
+  "False_True": [
+   0.145751953125,
+   -13.58428955078125,
+   128
+  ],
+  "True_True": [
+   18.47191047668457,
+   17.160377502441406,
+   128
+  ],
+  "False_False": [
+   -20.07489013671875,
+   -16.492496490478516,
+   128
+  ]
+ }
+}

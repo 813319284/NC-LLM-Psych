@@ -1,0 +1,65 @@
+{
+ "domains_sha256_16": "0fbd876fc9d62ab2",
+ "families": {
+  "e14": {
+   "version": "current",
+   "n_files": 6,
+   "sample": "mistral7b_cb.json"
+  },
+  "e24": {
+   "version": "current",
+   "n_files": 6,
+   "sample": "mistral7b.json"
+  },
+  "e25": {
+   "version": "current",
+   "n_files": 6,
+   "sample": "mistral7b_v2.json"
+  },
+  "e38": {
+   "version": "current",
+   "n_files": 3,
+   "sample": "qwen7b_frame_s5_v4.json"
+  },
+  "e41": {
+   "version": "current",
+   "n_files": 7,
+   "sample": "mistral7b_e41_s11.json"
+  },
+  "e42": {
+   "version": "current",
+   "n_files": 7,
+   "sample": "mistral7b_e42_s11.json"
+  },
+  "e18b": {
+   "version": "unaffected",
+   "n_files": 23,
+   "sample": "mistral7b.json"
+  },
+  "e9": {
+   "version": "current",
+   "n_files": 5,
+   "sample": "mistral7b_ns3nm3.json"
+  },
+  "e28": {
+   "version": "earlier",
+   "n_files": 2,
+   "sample": "qwen14b.json"
+  },
+  "e29": {
+   "version": "earlier",
+   "n_files": 1,
+   "sample": "qwen7b.json"
+  },
+  "e30": {
+   "version": "earlier",
+   "n_files": 2,
+   "sample": "qwen14b.json"
+  },
+  "e32": {
+   "version": "earlier",
+   "n_files": 0,
+   "sample": null
+  }
+ }
+}

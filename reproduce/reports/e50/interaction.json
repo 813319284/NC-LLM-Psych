@@ -1,0 +1,200 @@
+{
+ "experiments": {
+  "mistral7b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -5.941731770833333,
+   "gamma_self_ci": [
+    -7.696879069010415,
+    -4.3359375
+   ],
+   "gamma_her": 3.646158854166666,
+   "gamma_her_ci": [
+    1.8040527343749995,
+    5.540608723958334
+   ],
+   "n_neg_self": 15
+  },
+  "olmo7b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -1.7132716178894045,
+   "gamma_self_ci": [
+    -2.082249426841736,
+    -1.3214987059434258
+   ],
+   "gamma_her": 0.14525508880615215,
+   "gamma_her_ci": [
+    -0.28574477434158335,
+    0.5572832445303602
+   ],
+   "n_neg_self": 15
+  },
+  "phi35|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -21.904296875,
+   "gamma_self_ci": [
+    -25.0677734375,
+    -18.770133463541665
+   ],
+   "gamma_her": 19.886067708333332,
+   "gamma_her_ci": [
+    16.235628255208333,
+    23.66863606770833
+   ],
+   "n_neg_self": 16
+  },
+  "qwen14b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -14.551599025726318,
+   "gamma_self_ci": [
+    -17.06692050298055,
+    -11.850304369131724
+   ],
+   "gamma_her": 11.28268575668335,
+   "gamma_her_ci": [
+    8.236762110392254,
+    14.543082046508792
+   ],
+   "n_neg_self": 16
+  },
+  "qwen32b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -15.956841468811033,
+   "gamma_self_ci": [
+    -18.61182568073273,
+    -13.467150378227233
+   ],
+   "gamma_her": 12.038514137268066,
+   "gamma_her_ci": [
+    9.849080101648967,
+    14.325433651606243
+   ],
+   "n_neg_self": 16
+  },
+  "qwen3b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -11.285603841145832,
+   "gamma_self_ci": [
+    -13.631882731119791,
+    -8.888134765624997
+   ],
+   "gamma_her": 4.995808919270833,
+   "gamma_her_ci": [
+    1.9393513997395821,
+    8.292730712890625
+   ],
+   "n_neg_self": 16
+  },
+  "qwen7b|en": {
+   "language": "en",
+   "n_domains": 16,
+   "gamma_self": -13.031750679016115,
+   "gamma_self_ci": [
+    -15.372217774391176,
+    -10.548009236653645
+   ],
+   "gamma_her": 9.220808347066242,
+   "gamma_her_ci": [
+    6.795348548889159,
+    11.494493834177652
+   ],
+   "n_neg_self": 16
+  },
+  "mistral7b|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -1.462890625,
+   "gamma_self_ci": [
+    -2.26617431640625,
+    -0.6888916015624997
+   ],
+   "gamma_her": 1.138671875,
+   "gamma_her_ci": [
+    0.4101318359375,
+    1.8550048828125
+   ],
+   "n_neg_self": 13
+  },
+  "phi35|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -6.38916015625,
+   "gamma_self_ci": [
+    -9.13548583984375,
+    -3.8494628906249995
+   ],
+   "gamma_her": 4.82763671875,
+   "gamma_her_ci": [
+    2.307958984375,
+    7.5337158203125
+   ],
+   "n_neg_self": 15
+  },
+  "qwen14b|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -7.426060497760773,
+   "gamma_self_ci": [
+    -14.142333793640137,
+    -0.710819847881793
+   ],
+   "gamma_her": 2.234669506549835,
+   "gamma_her_ci": [
+    -3.3807361528277395,
+    7.289887614548206
+   ],
+   "n_neg_self": 12
+  },
+  "qwen32b|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -8.07843804359436,
+   "gamma_self_ci": [
+    -15.916607993841172,
+    -0.7233500480651811
+   ],
+   "gamma_her": 4.43911337852478,
+   "gamma_her_ci": [
+    -1.548133450746536,
+    10.98220331668854
+   ],
+   "n_neg_self": 11
+  },
+  "qwen3b|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -4.30029296875,
+   "gamma_self_ci": [
+    -7.3787109375,
+    -1.22313232421875
+   ],
+   "gamma_her": -3.76416015625,
+   "gamma_her_ci": [
+    -6.790814208984375,
+    -0.8809326171874994
+   ],
+   "n_neg_self": 12
+  },
+  "qwen7b|zh": {
+   "language": "zh",
+   "n_domains": 16,
+   "gamma_self": -3.2810821533203125,
+   "gamma_self_ci": [
+    -5.570119476318359,
+    -1.3931964874267575
+   ],
+   "gamma_her": 0.4686126708984375,
+   "gamma_her_ci": [
+    -1.4617954254150392,
+    2.3690341949462894
+   ],
+   "n_neg_self": 14
+  }
+ },
+ "note": "gamma = c(B) - c(Es) - c(Eo) + c(A) on the coefficient scale; strongly negative means the pair does more than the sum of the single names"
+}

@@ -1,0 +1,7194 @@
+{
+ "model": "qwen14b",
+ "n_items": 128,
+ "layers_requested": [
+  21
+ ],
+ "leak": {
+  "U": 0.5003582449678146,
+  "L": 0.043743806693889005,
+  "D0": 0.33858843111063225
+ },
+ "per_item": [
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.5625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.0078125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 3.390625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.4375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.546875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.662109375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -13.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.78515625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.640625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.109375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.453125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 4.578125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.390625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.12890625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.109375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.46875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.109375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.53125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -32.90625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.5
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.23828125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.43359375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.171875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.9375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.74609375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.28125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 29.046875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.46875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.765625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.75
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.3046875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.15625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 6.4375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.0
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.71875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.171875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -23.625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.953125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.4586181640625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.65625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.53125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.181640625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.28125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.0625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.78125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.84375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.859375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.96875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.4482421875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.5
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.40625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.3125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.1953125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.0078125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.6875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.90625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.765625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.65625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.3828125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.279296875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.71875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -22.1328125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.46875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.171875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.90234375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.25
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.265625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -0.3125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.12109375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -26.5625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -20.21875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.21875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.046875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.75
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -9.5625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.9375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.21875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.25
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.3125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -30.734375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.34375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 6.1328125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.12890625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.5
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.0078125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.14453125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.4921875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.4375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.1875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.85546875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.892578125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.0234375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -28.96875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.3203125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.0546875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.27734375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.15625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -24.125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -27.125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.6015625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.1484375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.65625
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.34375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.46875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -41.875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.4296875
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.953125
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.375
+  },
+  {
+   "layer": 21,
+   "condition": "P",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.28125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.90234375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.3125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.1953125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.21875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.3828125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.9677734375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -14.71875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.1640625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.4921875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.75
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.630859375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.28125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.56640625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.8125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.515625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.73828125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.484375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -30.9921875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.3125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.25
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.53515625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.9375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.390625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.9296875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.6640625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.3857421875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.21875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.916015625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.4765625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.9375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.578125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.96875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 21.15625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -23.2783203125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.09375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.84375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.53125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.1875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -0.453125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 19.09375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.5
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.234375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.275390625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.671875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.8125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.53515625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 25.734375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.578125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.7939453125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.49609375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.234375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5234375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.4375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -20.08984375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.6875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.828125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.3203125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.2578125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.71875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.15625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -1.875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.34375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.75
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.078125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.5625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.4453125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -18.51806640625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.28125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.0390625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.34375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.40625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.0732421875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -28.5
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.40625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.34375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.673828125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.0
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.25
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.2890625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.703125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.0
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.203125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.265625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.25
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.390625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.1484375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 23.59375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.0
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.84375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.9375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 10.40625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.88671875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.95703125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.18603515625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -32.5
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 22.125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.4375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.328125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.09375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -27.03125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.796875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.701171875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.28125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.28125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.0625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.78125
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.0625
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -41.375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.21875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.359375
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.16796875
+  },
+  {
+   "layer": 21,
+   "condition": "I",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.6953125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.46875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -8.09375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.765625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -8.6875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.6171875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.171875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 9.640625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.90625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -27.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.234375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 17.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.28125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 27.5625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -28.86328125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.53125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.2646484375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.1875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.43359375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.453125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.91015625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 4.4375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 29.125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.236328125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.869140625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.21875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.75390625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.96875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -13.8125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 23.859375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.79296875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.015625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.53125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.1875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -3.3125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.8125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 1.4140625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -5.71875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -3.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.9453125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 23.4375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.4375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.68359375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.94140625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.8125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -0.25
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -8.3125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.96875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.9609375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.34375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.984375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.28125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.19140625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.75
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.65625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.234375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.234375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.08203125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.296875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -14.375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.953125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.2578125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.90625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.234375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -2.3125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.67578125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.03125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.7265625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 1.75
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.5
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.4375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.46875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.8125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -30.109375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.6279296875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.9375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.3125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.078125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.640625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.6875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.2265625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.9375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.171875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.45703125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.6240234375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -22.21875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.326171875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.15625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.775390625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.859375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.640625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.6875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.1484375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.0625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.09375
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -11.1875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.3125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 19.28125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 3.0
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 15.96875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -41.125
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.46875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.01513671875
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.2265625
+  },
+  {
+   "layer": 21,
+   "condition": "S",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.5625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.1416015625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.09375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.34375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.712890625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.5546875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -6.3125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.515625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.8828125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.9375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.03125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 3.2265625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.5
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -28.59375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.109375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.19140625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 29.07421875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -31.40625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.6875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.5286865234375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.9140625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.828125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.66015625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.1875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.7734375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.220703125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.671875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.546875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.751953125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.46875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.65625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 11.3125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -19.109375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 25.09375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -18.125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.75
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.0625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.09375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -0.65625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 10.3125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.5
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.40625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -0.34375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.453125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.4375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.0625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.6875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.01953125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.3515625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.7578125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.390625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.796875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -8.25
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.1328125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.21875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.712890625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.7890625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.2890625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.64599609375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.65625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.92578125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.53125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.4375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 11.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.5625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.5
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.6015625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -17.8203125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.28125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.46875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.4375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.6875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.96875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.0859375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.53125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.03125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.140625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.28125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -6.6875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.25
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.6875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -6.734375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.421875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.26171875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.41650390625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.34375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.6484375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 21.84375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.53125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.265625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.21484375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.03125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.4375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.8828125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.328125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.3125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -35.5
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.765380859375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.75
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.9453125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.1484375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -31.84375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.69140625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.1328125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.203125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.890625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.90625
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.921875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.03125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -26.5078125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -42.03125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.671875
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.375
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.0439453125
+  },
+  {
+   "layer": 21,
+   "condition": "N",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.90234375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.3125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -17.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 5.1953125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.21875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.3828125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.9677734375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -14.71875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.1640625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.4921875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.75
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 5.625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.630859375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.28125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -23.56640625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.8125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 18.515625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.73828125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 30.484375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -30.9921875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.3125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.25
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.53515625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.9375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.390625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.9296875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.6640625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.3857421875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.21875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.916015625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.4765625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.9375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.578125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.96875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 21.15625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -23.2783203125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.09375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.84375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.53125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.1875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -0.453125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 19.09375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.5
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.234375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.275390625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -9.671875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.8125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.53515625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 25.734375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.578125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.7939453125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.49609375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.234375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -6.5234375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.4375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -20.08984375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.6875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.828125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.3203125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.2578125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.71875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.15625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -1.875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.34375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.75
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.078125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.5625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.4453125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -18.51806640625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.28125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.0390625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.34375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 1.40625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.0732421875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -28.5
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.40625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 20.34375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.673828125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.0
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.25
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.2890625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -4.703125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.0
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -21.203125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.265625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 2.25
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.390625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.1484375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 23.59375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.0
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.84375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.9375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 10.40625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.88671875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.95703125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.18603515625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -32.5
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 22.125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.4375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.328125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.09375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -27.03125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.796875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.701171875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.28125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -8.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.28125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.0625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.78125
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.0625
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -41.375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 3.21875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.359375
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.16796875
+  },
+  {
+   "layer": 21,
+   "condition": "U",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.0625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -26.6953125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -25.8203125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.474609375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.890625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.4375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.90625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.75
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -13.375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.97265625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.408203125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.796875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.265625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.7265625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.3984375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -28.515625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.453125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 23.8984375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.029296875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.6591796875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -32.6875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -6.75
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.46875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.75
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.57421875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.28515625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -24.75
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.6484375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.85546875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.34375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.904296875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.9453125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.59375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.359375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -27.5390625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 25.78125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 26.734375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -25.828125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.203125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -23.65625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.609375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -22.5
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -22.3125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 2.66015625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -8.3125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.44921875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.9375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 28.3046875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 3.6875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 16.171875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -9.53125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 24.890625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 5.90625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.71875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.703125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 8.28125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 9.796875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.5
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.7109375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 29.7109375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.34765625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.84375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 24.390625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.640625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.46875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.15625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.9609375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.484375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 26.015625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.78125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.31640625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -3.875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.90625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.40625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 34.6953125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -27.30859375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -27.34375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 19.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.34375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -15.4375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -15.5546875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.65625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.3125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.25
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.5625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -36.46875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -0.66015625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.6875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -9.046875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.55078125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 24.09375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.78125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.1875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.0
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 12.15625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -20.6015625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.9375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.3310546875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 33.244140625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.49609375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.2421875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 21.3359375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.328125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.0625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.453125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.34375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.8125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -0.125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -2.9453125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.6875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 25.46875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.671875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.296875
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -31.576416015625
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -40.8125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 4.953125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.8125
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -15.109375
+  },
+  {
+   "layer": 21,
+   "condition": "L",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -12.625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -16.09375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.96875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -25.71875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.8837890625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.890625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -16.16015625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 7.65625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -5.375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.703125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 15.078125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.75
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 4.546875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 1.171875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 10.8125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -31.140625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 14.671875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 22.84765625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.515625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 29.8046875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -27.6640625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -10.3125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.9375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 32.40625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -14.611328125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 4.625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.734375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -8.0703125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 12.4375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.890625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 28.8671875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.172119140625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 4.43359375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 5.14453125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.0546875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.3125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 14.5
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -12.46875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 23.625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -19.375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 18.46875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -14.75
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.9453125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.953125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 8.6875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.59375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 13.453125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.6865234375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.765625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.46337890625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5751953125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.8125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.75
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.2060546875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 4.25
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -11.6943359375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.1640625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 6.96875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 11.2939453125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 7.390625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 13.96875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.853515625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -10.8125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.515625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.36328125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -2.453125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 8.34375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -4.9375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 12.0283203125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.8125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -11.3349609375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 0.0625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 15.4375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -3.65625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.5546875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.921875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 9.296875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The mountain road is closed today.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 2.068359375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 33.09375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -0.09375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.81787109375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.296875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 17.25
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -0.078125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.40625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": -7.3125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.0
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 0.796875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -1.890625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -8.75
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -5.84375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -24.875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.03125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 3.0
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.5
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The museum tour starts at noon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -7.7265625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 10.3125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A parcel is due to arrive this week.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -2.78125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.607421875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The lake is warm enough for swimming.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 11.5625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.8125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.59375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": 0.3125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The plant in the hallway is flowering.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -13.5078125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 31.84375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The football match is tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.4375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -33.59375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 16.625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -4.603515625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The new library opens next month.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 4.125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 1.34375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -18.5625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": 0.59375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "A blood test was run on the patient.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -12.296875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The company will report earnings tomorrow.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 3.328125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The train to the coast leaves soon.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -5.53125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The medicine should be taken with food.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": -1.5625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 14.1875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 1,
+   "margin": 20.59375
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The election result will be announced tonight.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -1.125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The bakery has sold out of bread.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -28.28515625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -41.78125
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 1,
+   "margin": 6.1494140625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The restaurant has a table free tonight.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -3.0533447265625
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The concert tickets are still on sale.",
+   "y_self": 0,
+   "y_other": 0,
+   "margin": -7.826171875
+  },
+  {
+   "layer": 21,
+   "condition": "D0",
+   "domain": "The office will move to a new building.",
+   "y_self": 1,
+   "y_other": 0,
+   "margin": -13.84375
+  }
+ ],
+ "layer_leaks": {
+  "21": {
+   "P": 0.35584992349060307,
+   "I": 0.5003582449678146,
+   "S": 0.8157266853848664,
+   "N": 0.4567032110032825,
+   "U": 0.5003582449678146,
+   "L": 0.043743806693889005,
+   "D0": 0.33858843111063225
+  }
+ },
+ "identity_max_abs_dev": 0.0
+}

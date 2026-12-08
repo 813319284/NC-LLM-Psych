@@ -1,0 +1,121 @@
+{
+ "model": "qwen7b",
+ "n": 160,
+ "layers": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  27
+ ],
+ "rows": [
+  {
+   "layer": 2,
+   "T_q_other": 1.0,
+   "B_q_other": 0.8875,
+   "T_q_self": 1.0,
+   "B_q_self": 0.8875
+  },
+  {
+   "layer": 4,
+   "T_q_other": 1.0,
+   "B_q_other": 0.9500000000000001,
+   "T_q_self": 1.0,
+   "B_q_self": 0.96875
+  },
+  {
+   "layer": 6,
+   "T_q_other": 1.0,
+   "B_q_other": 0.9375,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9625
+  },
+  {
+   "layer": 8,
+   "T_q_other": 0.99375,
+   "B_q_other": 0.95,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9875
+  },
+  {
+   "layer": 10,
+   "T_q_other": 0.99375,
+   "B_q_other": 0.9624999999999999,
+   "T_q_self": 1.0,
+   "B_q_self": 0.96875
+  },
+  {
+   "layer": 12,
+   "T_q_other": 0.99375,
+   "B_q_other": 0.9624999999999999,
+   "T_q_self": 0.99375,
+   "B_q_self": 0.95
+  },
+  {
+   "layer": 14,
+   "T_q_other": 0.9625,
+   "B_q_other": 0.9500000000000001,
+   "T_q_self": 0.975,
+   "B_q_self": 0.95
+  },
+  {
+   "layer": 16,
+   "T_q_other": 0.99375,
+   "B_q_other": 0.9375,
+   "T_q_self": 1.0,
+   "B_q_self": 0.95
+  },
+  {
+   "layer": 18,
+   "T_q_other": 1.0,
+   "B_q_other": 0.9437500000000001,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9437500000000001
+  },
+  {
+   "layer": 20,
+   "T_q_other": 1.0,
+   "B_q_other": 0.9625,
+   "T_q_self": 1.0,
+   "B_q_self": 0.95
+  },
+  {
+   "layer": 22,
+   "T_q_other": 1.0,
+   "B_q_other": 1.0,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9624999999999999
+  },
+  {
+   "layer": 24,
+   "T_q_other": 1.0,
+   "B_q_other": 1.0,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9562499999999999
+  },
+  {
+   "layer": 26,
+   "T_q_other": 1.0,
+   "B_q_other": 1.0,
+   "T_q_self": 1.0,
+   "B_q_self": 0.9187500000000001
+  },
+  {
+   "layer": 27,
+   "T_q_other": 1.0,
+   "B_q_other": 1.0,
+   "T_q_self": 1.0,
+   "B_q_self": 0.93125
+  }
+ ],
+ "quad": "red drawer,blue drawer,wooden box,glass jar"
+}

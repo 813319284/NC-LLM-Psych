@@ -1,0 +1,130 @@
+{
+ "models": {
+  "mistral7b": {
+   "n_layers": 31,
+   "peak_layer": 14,
+   "peak": 0.1257975388520269,
+   "peak_ci": [
+    0.8277119255530331,
+    1.8934746550120194
+   ],
+   "peak_unnamed": -0.02577468409224302,
+   "identity": -0.0,
+   "shuffled": 0.1374692197141779,
+   "rel_depth": 0.45161290322580644,
+   "depth_pct": 45.2,
+   "leak_u": 1.2985210278443362,
+   "leak_l": 0.7251267923110638,
+   "leak_unnamed": 1.12663863467722,
+   "peak_pct": 12.6,
+   "identity_pct": -0.0,
+   "shuffled_pct": 13.7,
+   "unnamed_pct": -2.6
+  },
+  "phi35": {
+   "n_layers": 31,
+   "peak_layer": 14,
+   "peak": 0.0889660241962497,
+   "peak_ci": [
+    0.45996011200443565,
+    1.1653143120573022
+   ],
+   "peak_unnamed": 0.11059983733971397,
+   "identity": -0.0,
+   "shuffled": 0.08249053101138354,
+   "rel_depth": 0.45161290322580644,
+   "depth_pct": 45.2,
+   "leak_u": 0.7717862830157597,
+   "leak_l": 0.27298736390367956,
+   "leak_unnamed": 0.5585811537083483,
+   "peak_pct": 8.9,
+   "identity_pct": -0.0,
+   "shuffled_pct": 8.2,
+   "unnamed_pct": 11.1
+  },
+  "qwen14b": {
+   "n_layers": 47,
+   "peak_layer": 21,
+   "peak": 0.31647777504249686,
+   "peak_ci": [
+    0.1113427938747131,
+    0.6673664378765152
+   ],
+   "peak_unnamed": 0.09560589921237483,
+   "identity": -0.0,
+   "shuffled": -0.6056608177107535,
+   "rel_depth": 0.44680851063829785,
+   "depth_pct": 44.7,
+   "leak_u": 0.5003582449678146,
+   "leak_l": 0.043743806693889005,
+   "leak_unnamed": 0.33858843111063225,
+   "peak_pct": 31.6,
+   "identity_pct": -0.0,
+   "shuffled_pct": -60.6,
+   "unnamed_pct": 9.6
+  },
+  "qwen32b": {
+   "n_layers": 63,
+   "peak_layer": 36,
+   "peak": 0.35364224122465515,
+   "peak_ci": [
+    0.07224303146108761,
+    0.7427855557688022
+   ],
+   "peak_unnamed": -0.07515788323465471,
+   "identity": -0.0,
+   "shuffled": -0.12399182927982252,
+   "rel_depth": 0.5714285714285714,
+   "depth_pct": 57.1,
+   "leak_u": 0.5600664657898694,
+   "leak_l": 0.0406307770034725,
+   "leak_unnamed": 0.5209433188123131,
+   "peak_pct": 35.4,
+   "identity_pct": -0.0,
+   "shuffled_pct": -12.4,
+   "unnamed_pct": -7.5
+  },
+  "qwen3b": {
+   "n_layers": 35,
+   "peak_layer": 16,
+   "peak": 0.5143816208611987,
+   "peak_ci": [
+    -0.3060515918031319,
+    0.6396118560469057
+   ],
+   "peak_unnamed": 0.3831384284167214,
+   "identity": -0.0,
+   "shuffled": -1.7581798939558388,
+   "rel_depth": 0.45714285714285713,
+   "depth_pct": 45.7,
+   "leak_u": 0.48488895791271935,
+   "leak_l": -0.16774690423239674,
+   "leak_unnamed": 0.2281972038263429,
+   "peak_pct": 51.4,
+   "identity_pct": -0.0,
+   "shuffled_pct": -175.8,
+   "unnamed_pct": 38.3
+  },
+  "qwen7b": {
+   "n_layers": 27,
+   "peak_layer": 12,
+   "peak": 0.3964094517324227,
+   "peak_ci": [
+    0.21681149449984954,
+    0.849657817717343
+   ],
+   "peak_unnamed": 0.30218534479413595,
+   "identity": -0.0,
+   "shuffled": -0.5711564066429644,
+   "rel_depth": 0.4444444444444444,
+   "depth_pct": 44.4,
+   "leak_u": 0.837197898894367,
+   "leak_l": -0.039638221751299725,
+   "leak_unnamed": 0.35848093937864317,
+   "peak_pct": 39.6,
+   "identity_pct": -0.0,
+   "shuffled_pct": -57.1,
+   "unnamed_pct": 30.2
+  }
+ }
+}
