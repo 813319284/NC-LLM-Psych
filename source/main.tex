@@ -247,8 +247,8 @@ Phi-3.5-mini & $7.89$ & $5.28$ & $0.67$ & \num{0.77} & \num{0.53}\\
 
 The coefficient on the model's own reading is positive wherever the model solves the task,
 and its ratio to $k_{\mathrm{Ana}}$ falls from \num{0.99} at \num{3}B to \num{0.40} at
-\num{7}B, stays at \num{0.42} at \num{14}B and reaches \num{0.18} at \num{32}B. Capability
-reduces the leak fivefold across the ladder without removing it---the ordering holds on a second,
+\num{7}B, stays at \num{0.42} at \num{14}B and reaches \num{0.18} at \num{32}B. The leak falls
+approximately fivefold across the Qwen scale ladder without disappearing---the ordering holds on a second,
 independent draw of items (Supplementary Table~S5)---and the largest
 model still gives its own private reading nearly one fifth of the weight of the agent's, and the
 per-story coefficient is positive in eight of eight cover stories in four of the six models
